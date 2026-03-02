@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 7 - Database Fundamentals (Short Q/A)</title>
+    <style>
+        /* Simple Black Pen Style */
+        body {
+            background-color: #ffffff;
+            color: #000000;
+            font-family: "Times New Roman", Times, serif;
+            margin: 0;
+            padding: 40px;
+            line-height: 1.8;
+        }
+        h1 { text-align: center; text-decoration: underline; font-size: 26px; margin-bottom: 40px; }
+        .qa-container { margin-bottom: 35px; padding-bottom: 10px; border-bottom: 1px solid #000; }
+        .question { font-weight: bold; font-size: 19px; display: block; margin-bottom: 8px; }
+        .answer { font-size: 18px; text-align: justify; display: block; }
+        ul { margin-top: 5px; }
+        b { font-weight: bold; }
+    </style>
+</head>
+<body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <header style="background: #2c3e50; color: white; padding: 40px; text-align: center; font-family: sans-serif;">
+    <h1 style="margin: 0;">Unit 7: Database Fundemaantals</h1>
+    <p style="font-size: 1.2rem;">Detailed Solution of All Exercise Questions</p>
+    <a href="index.html" style="color: #3498db; text-decoration: none; font-weight: bold;">← Back to Main Menu</a>
+</header>
+
+<main style="max-width: 1000px; margin: 30px auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 5px 25px rgba(0,0,0,0.1); font-family: 'Segoe UI', Tahoma, Geneva, sans-serif;">
+
+    <h2 style="color: #2c3e50; border-bottom: 4px solid #3498db; padding-bottom: 10px;">Part A: Short Answer Questions</h2>
+
+    <div style="margin-bottom: 30px;">
+    <h1>UNIT 7: DATABASE FUNDAMENTALS - SHORT QUESTIONS</h1>
+
+    <div class="qa-container">
+        <span class="question">i. Define the terms Database and DBMS.</span>
+        <span class="answer">
+            <b>Database:</b> A database is an organized collection of related data stored in such a way that it can be easily accessed, retrieved, and managed. It is designed to store large volumes of information efficiently.<br>
+            <b>DBMS:</b> A Database Management System (DBMS) is a software suite used to define, create, maintain, and control access to the database. It acts as an interface between the database and the end-users.
+        </span>
+        
+    </div>
+
+    <div class="qa-container">
+        <span class="question">ii. Give three examples of Data and Information.</span>
+        <span class="answer">
+            1. <b>Student Marks:</b> Raw marks obtained in different subjects are <b>Data</b>, while the final Percentage or Grade is <b>Information</b>.<br>
+            2. <b>Weather Figures:</b> Daily temperature readings are <b>Data</b>, while a weekly weather report or climate trend is <b>Information</b>.<br>
+            3. <b>Sales Records:</b> Individual prices of items sold are <b>Data</b>, while the Total Monthly Profit is <b>Information</b>.
+        </span>
+    </div>
+
+    <div class="qa-container">
+        <span class="question">iii. Write three disadvantages of File Management System.</span>
+        <span class="answer">
+            1. <b>Data Redundancy:</b> The same data may be duplicated in different files, leading to wasted storage space.<br>
+            2. <b>Data Inconsistency:</b> Changes made in one file might not be updated in another, leading to conflicting information.<br>
+            3. <b>Poor Security:</b> It is difficult to restrict access to specific parts of the data, making it less secure than a DBMS.
+        </span>
+    </div>
+
+    <div class="qa-container">
+        <span class="question">iv. Give any four advantages of Database System.</span>
+        <span class="answer">
+            1. <b>Reduced Redundancy:</b> It minimizes data duplication by storing data in a centralized location.<br>
+            2. <b>Data Sharing:</b> Multiple users can access the same data simultaneously from different locations.<br>
+            3. <b>Data Integrity:</b> It ensures that the data is accurate and consistent throughout the database.<br>
+            4. <b>Better Security:</b> DBMS provides strong security features like user authentication and access controls.
+        </span>
+    </div>
+
+    <div class="qa-container">
+        <span class="question">v. Differentiate between DDL and DML.</span>
+        <span class="answer">
+            <b>DDL (Data Definition Language):</b> It is used to define or change the structure of the database, such as creating or deleting tables. Examples: CREATE, ALTER, DROP.<br>
+            <b>DML (Data Manipulation Language):</b> It is used to manage and manipulate the data stored within the database objects. Examples: SELECT, INSERT, UPDATE, DELETE.
+        </span>
+    </div>
+
+    <div class="qa-container">
+        <span class="question">vi. What is a Data Model?</span>
+        <span class="answer">
+            A data model is a collection of concepts and rules used to describe the structure, relationships, and constraints of the data in a database. It serves as a blueprint for designing the database (e.g., Hierarchical, Network, and Relational models).
+        </span>
+        
+    </div>
+
+    <div class="qa-container">
+        <span class="question">vii. Differentiate between Cardinality and Modality.</span>
+        <span class="answer">
+            <b>Cardinality:</b> It specifies the maximum number of instances of one entity that can be associated with another entity (e.g., One-to-One, One-to-Many).<br>
+            <b>Modality:</b> It specifies the minimum number of instances (either 0 or 1) that must be associated with another entity, indicating whether the relationship is Optional or Mandatory.
+        </span>
+        
+    </div>
+
+    <div class="qa-container">
+        <span class="question">viii. What is Primary Key and Foreign Key?</span>
+        <span class="answer">
+            <b>Primary Key:</b> A field or combination of fields that uniquely identifies each record in a table. It cannot contain null values.<br>
+            <b>Foreign Key:</b> A field in one table that links to the primary key of another table. It is used to establish and enforce a relationship between the two tables.
+        </span>
+        
+    </div>
+
+    <div class="qa-container">
+        <span class="question">ix. What is Relation?</span>
+        <span class="answer">
+            In a relational database, a <b>Relation</b> is another name for a <b>Table</b>. It is a two-dimensional structure consisting of rows (tuples) and columns (attributes) used to store related data about a specific entity.
+        </span>
+    </div>
+
+    <div class="qa-container">
+        <span class="question">x. What is the role of DBA?</span>
+        <span class="answer">
+            The <b>Database Administrator (DBA)</b> is a person responsible for the overall management of the database system. Their roles include installing software, monitoring performance, ensuring data security, managing user accounts, and performing data backups and recovery.
+        </span>
+    </div>
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 7 - Exercise Q3: Detailed Long Answers</title>
+    <style>
+        body {
+            background-color: #ffffff;
+            color: #000000;
+            font-family: "Times New Roman", Times, serif;
+            margin: 0;
+            padding: 60px;
+            line-height: 2.2; /* Extra space for length */
+        }
+        h1 { text-align: center; text-decoration: underline; font-size: 28px; margin-bottom: 50px; font-weight: bold; }
+        h2 { border-bottom: 2px solid black; display: block; margin-top: 60px; text-transform: uppercase; font-size: 22px; padding-bottom: 5px; }
+        h3 { font-size: 20px; font-weight: bold; margin-top: 35px; text-decoration: underline; }
+        p { font-size: 19px; text-align: justify; margin-bottom: 25px; text-indent: 30px; }
+        li { font-size: 19px; margin-bottom: 15px; text-align: justify; }
+        .question-block { border: 2px solid black; padding: 45px; margin-bottom: 90px; }
+        b { font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <h1>Q3. GIVE DETAILED ANSWERS TO THE FOLLOWING QUESTIONS</h1>
+
+    <div class="question-block">
+        <h2>i. Explain different types of database models.</h2>
+        <p>A database model is a set of logical observations used to define how data is connected to each other and how it is processed and stored inside the computer system. It serves as a blueprint for the conceptual design of the database.</p>
+        
+        <h3>1. Hierarchical Model</h3>
+        <p>The hierarchical model is the oldest type of database model. It organizes data in a tree-like structure where each record has a single parent but can have multiple children. This "Parent-Child" relationship is very efficient for large mainframe systems but is extremely rigid. If a relationship changes, the entire structure must be redesigned. It is represented as a hierarchy of levels starting from the Root node.</p>
+        
+
+        <h3>2. Network Model</h3>
+        <p>The network model was developed to overcome the limitations of the hierarchical model. It allows a "Many-to-Many" relationship. In this structure, a child node (member) can have more than one parent node (owner). It uses complex pointers to link records together. While it is more flexible than the tree structure, its complexity makes it very difficult for programmers to manage and maintain over long periods.</p>
+        
+
+        <h3>3. Relational Model</h3>
+        <p>The relational model is the modern standard for database management. It organizes data into two-dimensional tables called Relations. Every table consists of Rows (Tuples) and Columns (Attributes). Data is linked between tables using common fields known as Primary and Foreign keys. It offers the highest level of data independence and is managed using SQL. It is the most popular model used by Oracle, MySQL, and Microsoft SQL Server.</p>
+        
+    </div>
+
+    <div class="question-block">
+        <h2>ii. What is SQL? Explain its types.</h2>
+        <p>SQL stands for <b>Structured Query Language</b>. It is a standard programming language specifically designed for managing and manipulating data in Relational Database Management Systems (RDBMS). SQL allows users to create, search, update, and delete database records with ease. It is divided into three primary sub-languages:</p>
+
+        <h3>1. Data Definition Language (DDL)</h3>
+        <p>DDL is used to define the actual structure or schema of the database. It deals with creating the tables, indexes, and constraints that hold the data. Commands like <b>CREATE</b> (to make a new table), <b>ALTER</b> (to modify an existing structure), and <b>DROP</b> (to delete a table) fall under this category. DDL changes the physical architecture of the database, not the actual data values inside it.</p>
+
+        <h3>2. Data Manipulation Language (DML)</h3>
+        <p>DML is used for managing the data stored within the objects created by DDL. It allows users to perform CRUD operations (Create, Read, Update, Delete). The most common command is <b>SELECT</b> (to retrieve data), followed by <b>INSERT</b> (to add new records), <b>UPDATE</b> (to modify existing records), and <b>DELETE</b> (to remove data). DML is the part of SQL that end-users and programmers use most frequently.</p>
+
+        <h3>3. Data Control Language (DCL)</h3>
+        <p>DCL is used by the Database Administrator (DBA) to control access to the data. It ensures security and data privacy. It includes commands like <b>GRANT</b> (to give a user permission to access the database) and <b>REVOKE</b> (to take back permissions). DCL is vital for protecting sensitive information from unauthorized access or accidental deletion.</p>
+    </div>
+
+    <div class="question-block">
+        <h2>iii. Explain various steps of planning a database.</h2>
+        <p>Planning a database is a systematic process that ensures the final system meets the needs of the organization. A well-planned database reduces redundancy and increases performance.</p>
+
+        <h3>1. Requirement Analysis</h3>
+        <p>The first step is to sit with the stakeholders (users and managers) to identify what data needs to be stored and how it will be used. The designer collects all the necessary information about the business processes, reports required, and the types of queries that will be run. This step creates a formal "Requirement Specification" document.</p>
+
+        <h3>2. Conceptual Design (E-R Modeling)</h3>
+        <p>In this phase, the designer creates a high-level map of the database using Entity-Relationship (E-R) diagrams. They identify the main entities (like Student, Teacher, Course) and the relationships between them. This step ignores the technical software details and focuses strictly on the logical business rules and data flow.</p>
+        
+
+        <h3>3. Logical Design</h3>
+        <p>Once the E-R diagram is ready, it is transformed into a relational schema. This involves creating the tables, defining the primary and foreign keys, and applying Normalization techniques to ensure that there is no data duplication. At this stage, data types and field lengths are specified for every column.</p>
+
+        <h3>4. Physical Design</h3>
+        <p>The final step is the physical implementation of the database on the server hardware. The DBA selects the storage media, configures the DBMS software, and sets up security protocols. Performance tuning and indexing are also performed in this stage to ensure that the database can handle large volumes of data with high speed.</p>
+    </div>
+
+    <div class="question-block">
+        <h2>iv. What is a relation? Explain the degree of relationships with examples.</h2>
+        <p>In the relational model, a <b>Relation</b> is a two-dimensional table consisting of rows (tuples) and columns (attributes). It is the fundamental unit of storage. Every relation must have a unique name and must follow the rules of atomicity and uniqueness.</p>
+
+        <h3>Degree of Relationship</h3>
+        <p>The degree of a relationship refers to the number of entity types that participate in that specific relationship. It defines the complexity of the link between entities.</p>
+
+        <h3>1. Unary Relationship (Degree 1)</h3>
+        <p>A unary relationship occurs when a relationship exists between instances of the same entity type. It is also known as a recursive relationship. <b>Example:</b> In an "Employee" table, one employee might <b>manage</b> another employee. Both participants belong to the same entity set.</p>
+        
+
+        <h3>2. Binary Relationship (Degree 2)</h3>
+        <p>This is the most common type of relationship in database design. It involves two different entity types. <b>Example:</b> A "Student" <b>enrolls in</b> a "Course." Here, the relationship "Enroll" connects two separate entities (Student and Course). It can be 1:1, 1:N, or M:N.</p>
+        
+
+        <h3>3. Ternary Relationship (Degree 3)</h3>
+        <p>A ternary relationship involves three different entity types that are all associated with a single relationship at the same time. <b>Example:</b> A "Doctor" <b>prescribes</b> a "Medicine" to a "Patient." All three entities are required to complete the action of prescribing.</p>
+        
+    </div>
+
+    <div class="question-block">
+        <h2>v. What is ERD? Draw an ERD for the following systems.</h2>
+        <p><b>ERD (Entity-Relationship Diagram)</b> is a graphical representation of the logical structure of a database. It shows the entities, their attributes, and the relationships between them using specific shapes like Rectangles, Ovals, and Diamonds.</p>
+
+        <h3>(a) Hospital Management System</h3>
+        <p>In this system, the main entities are <b>Patient, Doctor, Ward, and Medicine</b>. A Doctor treats multiple Patients (1:N), and a Patient is admitted to one Ward (N:1). Attributes include Patient_ID, Doctor_Specialization, and Ward_Number.</p>
+        
+
+        <h3>(b) Airline Booking System</h3>
+        <p>The key entities are <b>Passenger, Flight, Ticket, and Airplane</b>. A Passenger books a Ticket (1:1), and a Ticket belongs to a specific Flight (N:1). A Flight is assigned to an Airplane. Attributes include Passport_Number, Flight_Time, and Seat_Number.</p>
+        
+    </div>
+
+    <div class="question-block">
+        <h2>vi. Describe different steps of Transformation of E-R Model into Relational Schema.</h2>
+        <p>Transformation is the process of converting an abstract E-R diagram into actual database tables. This step bridges the gap between design and implementation.</p>
+
+        <h3>1. Mapping Entities to Tables</h3>
+        <p>Every entity in the ERD becomes a separate table in the relational schema. The name of the entity becomes the name of the table. For example, the "Student" entity rectangle becomes the "STUDENT" table.</p>
+
+        <h3>2. Mapping Attributes to Columns</h3>
+        <p>All attributes connected to an entity in the ERD become columns in the corresponding table. The <b>Key Attribute</b> (underlined in ERD) is officially designated as the <b>Primary Key</b> for that table.</p>
+
+        <h3>3. Mapping Relationships</h3>
+        <p>Relationships are handled based on their connectivity. In a <b>One-to-Many</b> relationship, the primary key of the "One" side is added as a <b>Foreign Key</b> to the "Many" side table. In a <b>Many-to-Many</b> relationship, a new "Junction Table" is created to link the two primary keys together.</p>
+
+        <h3>4. Handling Multi-valued Attributes</h3>
+        <p>If an entity has a multi-valued attribute (like Phone_Number where a person has three numbers), a new table is created specifically for that attribute to maintain normalization and avoid repeating groups.</p>
+    </div>
+
+    <div class="question-block">
+        <h2>vii. What is Normalization? Explain the following Normal Forms 1NF, 2NF, 3NF.</h2>
+        <p><b>Normalization</b> is the process of organizing data in a database to reduce data redundancy (duplication) and improve data integrity. It involves breaking a large table into smaller, related tables.</p>
+
+        <h3>1. First Normal Form (1NF)</h3>
+        <p>A table is in 1NF if it contains only atomic (single) values. This means no cell can contain multiple pieces of information or repeating groups. Every row must be unique, and every attribute must have a unique name. It is the basic requirement for any relational database.</p>
+
+        <h3>2. Second Normal Form (2NF)</h3>
+        <p>A table is in 2NF if it is already in 1NF and all non-key attributes are fully functional dependent on the entire primary key. This means there should be no <b>Partial Dependency</b> (where a column depends on only part of a composite key). If partial dependency exists, the table must be split.</p>
+
+        <h3>3. Third Normal Form (3NF)</h3>
+        <p>A table is in 3NF if it is in 2NF and there is no <b>Transitive Dependency</b>. This means a non-key attribute should not depend on another non-key attribute. Every column must depend on "the key, the whole key, and nothing but the key." This is the industry standard for most business databases.</p>
+        
+    </div>
+ <style>
+    /* Buttons ka Table/Container Style */
+    .custom-nav-section {
+        margin-top: 60px;
+        padding: 30px 0;
+        border-top: 3px double #000;
+        text-align: center;
+        background-color: #f9f9f9; /* Halki si background depth ke liye */
+    }
+
+    .nav-flex {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    /* Common Button Base Style */
+    .btn-action {
+        text-decoration: none;
+        padding: 14px 30px;
+        font-weight: bold;
+        font-family: 'Arial', sans-serif;
+        font-size: 16px;
+        border-radius: 4px;
+        min-width: 160px;
+        display: inline-block;
+        transition: all 0.3s ease;
+        border: 1px solid #444;
+        box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    }
+
+    /* 1. Gray - Left (Previous Lesson) */
+    .btn-left {
+        background-color: #808080; 
+        color: #ffffff !important;
+    }
+
+    /* 2. Silver White - Middle (Home Page) */
+    .btn-mid {
+        background-color: #C0C0C0; 
+        color: #000000 !important;
+    }
+
+    /* 3. Navy Blue - Right (Next Lesson) */
+    .btn-right {
+        background-color: #000080; 
+        color: #ffffff !important;
+    }
+
+    /* Hover Effects */
+    .btn-action:hover {
+        transform: translateY(-3px);
+        box-shadow: 4px 4px 10px rgba(0,0,0,0.3);
+        opacity: 0.9;
+    }
+
+    /* Footer Text */
+    .site-footer-text {
+        margin-top: 20px;
+        font-size: 14px;
+        color: #666;
+        font-style: italic;
+    }
+</style>
+
+<div class="custom-nav-section">
+    <div class="nav-flex">
+        <a href="unit6.html" class="btn-action btn-left">← Previous Lesson</a>
+        
+        <a href="index.html" class="btn-action btn-mid">🏠 Home Page</a>
+        
+        <a href="unit8.html" class="btn-action btn-right">Next Lesson →</a>
+    </div>
+    <p class="site-footer-text">© 2026 Computer Science XI - All Rights Reserved</p>
+</div>
+
+</body>
+</html>

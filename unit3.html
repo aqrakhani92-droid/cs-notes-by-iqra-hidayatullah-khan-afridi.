@@ -1,0 +1,691 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <header style="background: #2c3e50; color: white; padding: 40px; text-align: center; font-family: sans-serif;">
+    <h1 style="margin: 0;">Unit 3:Central processing unit</h1>
+    <p style="font-size: 1.2rem;">Detailed Solution of All Exercise Questions</p>
+    <a href="index.html" style="color: #3498db; text-decoration: none; font-weight: bold;">← Back to Main Menu</a>
+</header>
+
+<main style="max-width: 1000px; margin: 30px auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 5px 25px rgba(0,0,0,0.1); font-family: 'Segoe UI', Tahoma, Geneva, sans-serif;">
+
+    <h2 style="color: #2c3e50; border-bottom: 4px solid #3498db; padding-bottom: 10px;">Part A: Short Answer Questions</h2>
+
+    <div style="margin-bottom: 30px;">
+    
+    <h2 style="margin-top: 30px;">Q2. Give short answers to the following questions.</h2>
+
+    <div style="margin-bottom: 25px;">
+        <p style="font-weight: bold;">i. What is the function of ALU in the computer?</p>
+        <p>The Arithmetic and Logic Unit (ALU) is the main processing part of the CPU. It performs arithmetic operations like addition, subtraction, multiplication, and division, as well as logical operations such as comparing data items to see which one is greater or equal.</p>
+    </div>
+
+    <div style="margin-bottom: 25px;">
+        <p style="font-weight: bold;">ii. What is the function of control unit in the computer?</p>
+        <p>The Control Unit (CU) acts as a supervisor for the computer system. It manages and coordinates the activities of all other parts of the computer. It fetches instructions from memory, interprets them, and sends signals to other units to execute those instructions.</p>
+    </div>
+
+    <div style="margin-bottom: 25px;">
+        <p style="font-weight: bold;">iii. What is a microprocessor?</p>
+        <p>A microprocessor is a single integrated circuit (chip) that contains all the functions of a central processing unit (CPU). It acts as the brain of the computer, processing data and instructions to control the entire system.</p>
+    </div>
+
+    <div style="margin-bottom: 25px;">
+        <p style="font-weight: bold;">iv. Define system bus.</p>
+        <p>A system bus is a communication path that connects the CPU to other major components like memory and I/O devices. It consists of three main types of buses: the Data Bus, the Address Bus, and the Control Bus, which transfer data, addresses, and control signals respectively.</p>
+    </div>
+
+    <div style="margin-bottom: 25px;">
+        <p style="font-weight: bold;">v. Write short note on Memory Buffer Register (MBR).</p>
+        <p>The Memory Buffer Register (MBR) holds the contents of the memory word which is currently being read from or written to the memory. It acts as a temporary storage area between the CPU and memory to balance the speed difference during data transfer.</p>
+    </div>
+
+    <div style="margin-bottom: 25px;">
+        <p style="font-weight: bold;">vi. What is CPU operation?</p>
+        <p>CPU operation refers to the basic steps the processor takes to process data. This generally involves fetching an instruction from memory, decoding it to understand what task is required, and then executing that task using the ALU or other units.</p>
+    </div>
+
+    <div style="margin-bottom: 25px;">
+        <p style="font-weight: bold;">vii. What is meant by an instruction?</p>
+        <p>An instruction is a specific command given to the computer processor to perform a particular task. It usually consists of two parts: an Op-code (what to do) and an Operand (the data on which the operation is performed).</p>
+    </div>
+
+    <div style="margin-bottom: 25px;">
+        <p style="font-weight: bold;">viii. Differentiate between op-code and operand?</p>
+        <table border="1" style="width: 100%; border-collapse: collapse; text-align: left; margin-top: 10px;">
+            <tr>
+                <th style="padding: 10px;">Feature</th>
+                <th style="padding: 10px;">Op-Code</th>
+                <th style="padding: 10px;">Operand</th>
+            </tr>
+            <tr>
+                <td style="padding: 10px; font-weight: bold;">Definition</td>
+                <td style="padding: 10px;">It represents the operation or action to be performed (e.g., ADD, MOV).</td>
+                <td style="padding: 10px;">It represents the data or the address of the data on which the operation is performed.</td>
+            </tr>
+            <tr>
+                <td style="padding: 10px; font-weight: bold;">Purpose</td>
+                <td style="padding: 10px;">Tells the CPU *what* to do.</td>
+                <td style="padding: 10px;">Tells the CPU *where* or *on what* to do it.</td>
+            </tr>
+        </table>
+    </div>
+
+    <div style="margin-bottom: 25px;">
+        <p style="font-weight: bold;">x. Differentiate between CISC and RISC processor architecture.</p>
+        <table border="1" style="width: 100%; border-collapse: collapse; text-align: left; margin-top: 10px;">
+            <tr>
+                <th style="padding: 10px;">CISC (Complex Instruction Set Computer)</th>
+                <th style="padding: 10px;">RISC (Reduced Instruction Set Computer)</th>
+            </tr>
+            <tr>
+                <td style="padding: 10px;">Large number of complex and variable-length instructions.</td>
+                <td style="padding: 10px;">Small number of simple and fixed-length instructions.</td>
+            </tr>
+            <tr>
+                <td style="padding: 10px;">Instructions may take more than one clock cycle to execute.</td>
+                <td style="padding: 10px;">Each instruction usually executes in a single clock cycle.</td>
+            </tr>
+            <tr>
+                <td style="padding: 10px;">Focus is on hardware complexity.</td>
+                <td style="padding: 10px;">Focus is on software/compiler efficiency.</td>
+            </tr>
+        </table>
+    </div>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Unit 3 - Long Question 1</title>
+</head>
+<body style="background-color: #ffffff; color: #000000; font-family: 'Times New Roman', Times, serif; line-height: 1.8; padding: 50px; max-width: 1000px; margin: auto; text-align: justify;">
+
+    
+
+    <h2 style="border-left: 5px solid #000000; padding-left: 15px; margin-top: 40px;">Q1. What is CPU? Describe the basic components of CPU in detail.</h2>
+
+    <hr style="border: 1px solid #000000; margin-bottom: 30px;">
+
+    <h3>1. Definition of Central Processing Unit (CPU)</h3>
+    <p>
+        The Central Processing Unit (CPU) is the integral part of any computer system. It is often referred to as the "brain" of the computer because it controls all the activities of the computer system. Just like the human brain controls every action of the body, the CPU controls all the operations of the computer. It is a processor, central processor, or microprocessor that not only executes instructions but also controls the storage of data, input/output activities, and functions of different devices attached to it.
+    </p>
+
+    <h3>2. Basic Components of CPU</h3>
+    <p>The CPU consists of the following essential basic components:</p>
+    <ul>
+        <li>Arithmetic and Logic Unit (ALU)</li>
+        <li>Control Unit (CU)</li>
+        <li>Registers</li>
+        <li>Cache</li>
+        <li>Internal Buses</li>
+    </ul>
+
+    
+
+    <hr style="border: 0.5px dashed #000000; margin: 40px 0;">
+
+    <h3>3. Arithmetic and Logic Unit (ALU)</h3>
+    <p>
+        The Arithmetic Logic Unit is the main processing unit of the CPU. It performs the arithmetic and logic operations on data. ALU processes the data and then gives back the results. The results of an operation are stored in registers, which are temporary storage locations. Modern CPUs have more than one ALU to perform calculations simultaneously and improve efficiency.
+    </p>
+    <p>It consists of two main sub-parts:</p>
+    <ul>
+        <li><b>Arithmetic Unit:</b> This part performs basic mathematical operations such as addition, subtraction, multiplication, and division.</li>
+        <li><b>Logic Unit:</b> This part performs logical operations like comparison between two data items to determine if one is greater than, less than, or equal to the other.</li>
+    </ul>
+
+    <h3>4. Control Unit (CU)</h3>
+    <p>
+        The Control Unit manages the functions performed by different parts of the computer. It coordinates and controls the overall computer system. It executes program instructions, controls and directs the input, informs the ALU for processing, manages storage, and directs data to the output device.
+    </p>
+    <p>The main responsibilities of the CU include:</p>
+    <ul>
+        <li>Directing the flow of instructions and data within the CPU.</li>
+        <li>Providing timing and control signals to other units.</li>
+        <li>Interpreting (decoding) instructions and generating the necessary logic to execute them.</li>
+        <li>Sending read/write commands to the memory unit.</li>
+    </ul>
+
+    <hr style="border: 0.5px dashed #000000; margin: 40px 0;">
+
+    <h3>5. Registers (Detailed Explanation)</h3>
+    <p>
+        Registers are small memory locations available in the CPU. These are used to store data temporarily and provide the fastest way for the CPU to access data. Each register is designed for a specific purpose and holds a specific amount of bits, such as 16-bits, 32-bits, or 64-bits.
+    </p>
+
+    <h4>A. General Purpose Registers</h4>
+    <p>General-purpose registers are used by the CPU for performing arithmetic and logic operations and to hold the results of those operations.</p>
+    <ul>
+        <li><b>Accumulator (AX):</b> A general-purpose register used for performing arithmetic and logic operations and to hold the result of those operations.</li>
+        <li><b>Base Register (BX):</b> This register can hold a memory address that points to another variable.</li>
+        <li><b>Counter Register (CX):</b> Typically used for counting purposes in loops or repeated instructions.</li>
+        <li><b>Data Register (DX):</b> Used for input/output (I/O) operations and as a port number for I/O devices.</li>
+    </ul>
+
+    <h4>B. Special Purpose Registers</h4>
+    <p>These registers hold the state of a program and are used by the operating system to control the execution of programs.</p>
+    <ul>
+        <li><b>Instruction Register (IR):</b> Part of the control unit which stores the instructions currently being executed.</li>
+        <li><b>Memory Address Register (MAR):</b> Holds the memory address from which data will be read or to which data will be written.</li>
+        <li><b>Memory Buffer Register (MBR):</b> Holds the contents of the memory word which are to be moved from or to a memory location.</li>
+        <li><b>Program Counter (PC):</b> Also known as the Instruction Pointer, it holds the address (location) of the next instruction to be fetched.</li>
+    </ul>
+
+    <h3>6. Internal Buses</h3>
+    <p>
+        A bus is a subsystem that transfers data between computer components inside a computer. Internal buses connect all the components of the computer to the motherboard. These include the data bus, address bus, and control bus, which collectively allow the CPU to communicate with RAM and other peripherals.
+    </p>
+
+    <div style="margin-top: 50px; border-top: 1px solid #000000; padding-top: 10px; font-style: italic;">
+        <p>This concludes the detailed explanation of the CPU and its basic components as per the educational curriculum standards.</p>
+    </div>
+
+
+
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Unit 3 - Long Question 2</title>
+</head>
+<body style="background-color: #ffffff; color: #000000; font-family: 'Times New Roman', Times, serif; line-height: 1.8; padding: 50px; max-width: 1000px; margin: auto; text-align: justify; border: 1px solid #000000;">
+
+    <h2 style="border-left: 5px solid #000000; padding-left: 15px; margin-top: 40px;">Q2. What is a register? Explain different types of registers in detail.</h2>
+
+    <hr style="border: 1px solid #000000; margin-bottom: 30px;">
+
+    <h3>1. Definition and Role of Registers</h3>
+    <p>
+        Registers are small, extremely high-speed storage locations residing directly within the Central Processing Unit (CPU). They serve as the most immediate "workspace" for the processor, holding data, instructions, and memory addresses that are being processed at any given moment. 
+    </p>
+    <p>
+        Unlike RAM, which is located on the motherboard and is relatively slower, registers are built into the CPU circuitry, allowing the processor to access information at near-instant speeds. The size of a register (measured in bits, such as 32-bit or 64-bit) determines how much data the CPU can handle in a single operation.
+    </p>
+
+    <h3>2. General Purpose Registers (User-Visible)</h3>
+    <p>
+        General-purpose registers are primarily used by the CPU to perform arithmetic and logic operations and to store the intermediate results of these calculations. In many architectures, these are designated as follows:
+    </p>
+    
+    <ul style="list-style-type: none;">
+        <li style="margin-bottom: 15px; border-bottom: 1px dashed #cccccc; padding-bottom: 10px;">
+            <b>A. Accumulator Register (AX):</b> 
+            This is the most versatile and frequently used general-purpose register. It is specifically designed to store the input data for arithmetic operations and to hold the final result produced by the ALU.
+        </li>
+        <li style="margin-bottom: 15px; border-bottom: 1px dashed #cccccc; padding-bottom: 10px;">
+            <b>B. Base Register (BX):</b> 
+            The Base register is often used for memory addressing. It acts as a reference point or "base" to calculate the exact address of data stored in the computer's memory.
+        </li>
+        <li style="margin-bottom: 15px; border-bottom: 1px dashed #cccccc; padding-bottom: 10px;">
+            <b>C. Counter Register (CX):</b> 
+            This register is dedicated to managing repetitive tasks. It automatically keeps track of the number of times a loop or a specific set of instructions has been executed.
+        </li>
+        <li style="margin-bottom: 15px; border-bottom: 1px dashed #cccccc; padding-bottom: 10px;">
+            <b>D. Data Register (DX):</b> 
+            The Data register is commonly used for Input/Output (I/O) operations. It holds data that is being sent to or received from external devices connected to the system.
+        </li>
+    </ul>
+
+    <h3>3. Special Purpose Registers (System-Control)</h3>
+    <p>
+        Special-purpose registers are high-level internal registers used by the Control Unit (CU) to monitor the status of the processor and manage the execution of programs.
+    </p>
+
+    <ul style="list-style-type: none;">
+        <li style="margin-bottom: 20px;">
+            <b>i. Instruction Register (IR):</b> 
+            The IR is a part of the control unit that stores the instruction that is currently being executed or decoded. It holds the opcode so the CPU knows what specific task to perform.
+        </li>
+        <li style="margin-bottom: 20px;">
+            <b>ii. Memory Address Register (MAR):</b> 
+            This register stores the memory address of the next data item or instruction that the CPU needs to access. It points exactly to the location in RAM where the CPU wants to read or write.
+        </li>
+        <li style="margin-bottom: 20px;">
+            <b>iii. Memory Buffer Register (MBR):</b> 
+            The MBR acts as a temporary holding area for the actual data being transferred between the memory and the CPU. It holds the content of the memory word currently being processed.
+        </li>
+        <li style="margin-bottom: 20px;">
+            <b>iv. Program Counter (PC):</b> 
+            The Program Counter is essential for sequential processing. It holds the address of the <b>next</b> instruction that is waiting to be fetched and executed. Once an instruction is fetched, the PC automatically increments to point to the following address.
+        </li>
+        <li style="margin-bottom: 20px;">
+            <b>v. Instruction Pointer (IP):</b> 
+            In many modern systems, this is used interchangeably with the Program Counter to track the sequence of execution.
+        </li>
+    </ul>
+
+    <h3>4. Comparison of Common CPU Registers</h3>
+    <table border="1" style="width: 100%; border-collapse: collapse; text-align: left; margin-top: 10px;">
+        <thead>
+            <tr style="background-color: #f2f2f2;">
+                <th style="padding: 10px;">Register Name</th>
+                <th style="padding: 10px;">Abbreviation</th>
+                <th style="padding: 10px;">Primary Function</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td style="padding: 10px;">Accumulator</td>
+                <td style="padding: 10px;">AX</td>
+                <td style="padding: 10px;">Arithmetic/Logic results</td>
+            </tr>
+            <tr>
+                <td style="padding: 10px;">Memory Address Register</td>
+                <td style="padding: 10px;">MAR</td>
+                <td style="padding: 10px;">Holds memory addresses</td>
+            </tr>
+            <tr>
+                <td style="padding: 10px;">Memory Buffer Register</td>
+                <td style="padding: 10px;">MBR</td>
+                <td style="padding: 10px;">Holds data contents</td>
+            </tr>
+            <tr>
+                <td style="padding: 10px;">Program Counter</td>
+                <td style="padding: 10px;">PC</td>
+                <td style="padding: 10px;">Address of next instruction</td>
+            </tr>
+        </tbody>
+    </table>
+
+ <h2 style="border-left: 5px solid #000000; padding-left: 15px; margin-top: 40px;">Q3. What is system bus ? explain different types of buses used in computers </h2>
+
+    <h3>1. Definition of System Bus</h3>
+    <p>
+        A bus is a communication path or a set of parallel wires that connects the CPU to other major components of the computer system, such as memory and input/output (I/O) devices. The system bus is the primary highway for data transfer within the computer. 
+    </p>
+    <p>
+        The efficiency of a computer system depends heavily on the "Bus Width," which is the number of bits it can carry at once. For example, a 32-bit bus can transfer 32 bits of data simultaneously.
+    </p>
+
+    
+    <h3>2. Types of System Buses</h3>
+    <p>The system bus consists of three main types of buses, each responsible for carrying specific types of signals.</p>
+
+    <ul style="list-style-type: none; padding-left: 0;">
+        <li style="margin-bottom: 25px;">
+            <b style="font-size: 1.2rem;">A. Data Bus:</b>
+            <p>
+                The data bus is a bidirectional communication path used to transfer data and instructions between the CPU, memory, and I/O devices. It is called "bidirectional" because data can flow in both directions: from the CPU to memory/devices and vice versa.
+            </p>
+            <p>
+                The number of lines in the data bus determines its width. A 64-bit data bus is much faster than a 32-bit bus because it can move twice as much data in the same amount of time.
+            </p>
+        </li>
+
+        <li style="margin-bottom: 25px;">
+            <b style="font-size: 1.2rem;">B. Address Bus:</b>
+            <p>
+                The address bus is a unidirectional path used by the CPU to send memory addresses to the memory unit or I/O ports. It is "unidirectional" because the address always flows from the CPU to other components.
+            </p>
+            <p>
+                The width of the address bus determines the maximum amount of memory the CPU can address. For instance, a 16-bit address bus can access $2^{16}$ (65,536) unique memory locations.
+            </p>
+        </li>
+
+        <li style="margin-bottom: 25px;">
+            <b style="font-size: 1.2rem;">C. Control Bus:</b>
+            <p>
+                The control bus is used by the CPU to send control signals to different parts of the computer system. These signals coordinate and synchronize the activities of various components.
+            </p>
+            <p>Common control signals include:</p>
+            <ul>
+                <li><b>Memory Read/Write:</b> Tells the memory to prepare for data transfer.</li>
+                <li><b>I/O Read/Write:</b> Commands an input or output device to perform an operation.</li>
+                <li><b>Bus Request/Grant:</b> Manages which device has control of the bus at a given time.</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h3>3. Summary Table: Comparison of Buses</h3>
+    <table border="1" style="width: 100%; border-collapse: collapse; text-align: left; margin-top: 20px;">
+        <tr style="background-color: #f0f0f0;">
+            <th style="padding: 10px;">Bus Type</th>
+            <th style="padding: 10px;">Direction</th>
+            <th style="padding: 10px;">Primary Content</th>
+        </tr>
+        <tr>
+            <td style="padding: 10px;"><b>Data Bus</b></td>
+            <td style="padding: 10px;">Bidirectional</td>
+            <td style="padding: 10px;">Actual data and Instructions</td>
+        </tr>
+        <tr>
+            <td style="padding: 10px;"><b>Address Bus</b></td>
+            <td style="padding: 10px;">Unidirectional</td>
+            <td style="padding: 10px;">Memory addresses/locations</td>
+        </tr>
+        <tr>
+            <td style="padding: 10px;"><b>Control Bus</b></td>
+            <td style="padding: 10px;">Bidirectional/Multi</td>
+            <td style="padding: 10px;">Control signals and timing</td>
+        </tr>
+    </table>
+
+  
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Unit 3 - Long Question 4</title>
+</head>
+<body style="background-color: #ffffff; color: #000000; font-family: 'Times New Roman', Times, serif; line-height: 1.8; padding: 50px; max-width: 1000px; margin: auto; text-align: justify; border: 1px solid #000000;">
+
+
+    <h2 style="border-left: 5px solid #000000; padding-left: 15px; margin-top: 40px;">Q4. Explain different types of CPU instructions. Also give examples.</h2>
+
+    <hr style="border: 1px solid #000000; margin-bottom: 30px;">
+
+    <h3>1. Introduction to CPU Instructions</h3>
+    <p>
+        A CPU instruction is a group of bits that tells the computer to perform a specific operation. The program is represented by a series of instructions that the processor can accomplish. An instruction usually has two fields:
+    </p>
+    <ul>
+        <li><b>Operation Code (Op-code):</b> This represents the action that the processor will execute.</li>
+        <li><b>Operand:</b> This defines the parameters of the action, such as the data or memory address involved.</li>
+    </ul>
+
+    
+
+    <h3>2. Data Transfer Instructions</h3>
+    <p>
+        These instructions are used when data needs to be moved from one memory location to another, or from a register to a memory location. They do not change the data; they simply move or copy it.
+    </p>
+    <p><b>Detailed Examples:</b></p>
+    <ul>
+        <li><b>MOV (Move):</b> Transfers data from a memory location to a register, or from register to register. For example, <i>MOV A, B</i> moves the contents of register B to A.</li>
+        <li><b>LOAD (LD):</b> Loads particular register contents from memory.</li>
+        <li><b>STORE (STO):</b> Stores information from a register into a memory location.</li>
+    </ul>
+
+    <h3>3. Data Processing Instructions</h3>
+    <p>
+        Data processing instructions are related to the arithmetic and logic operations. These instructions are executed by the Arithmetic and Logic Unit (ALU), and the results are placed in a register.
+    </p>
+    <p>They are divided into three basic types:</p>
+    <ul>
+        <li><b>Arithmetic Instructions:</b> These perform basic operations like ADD, SUB (Subtraction), MUL (Multiplication), and DIV (Division). Other operations include ABSOLUTE, NEGATE, INCREMENT, and DECREMENT.</li>
+        <li><b>Logical Instructions:</b> These operate on binary data stored in registers using logic gates like AND, OR, and XOR.</li>
+        <li><b>Shift Instructions:</b> These are used for transferring bits either to the left or to the right of an operand.</li>
+    </ul>
+
+    <h3>4. Program Control Instructions</h3>
+    <p>
+        These instructions specify conditions for altering the sequence of program execution. They allow the CPU to jump to a different part of the code or repeat a process.
+    </p>
+    <p><b>Detailed Examples:</b></p>
+    <ul>
+        <li><b>JMP (Jump):</b> The JMP instruction causes the CPU to jump to a different location in the program.</li>
+        <li><b>LOOP:</b> This instruction is used when a number of statements need to be repeated a specific number of times.</li>
+        <li><b>HALT / STOP:</b> This instruction tells the CPU to stop the execution of the current program.</li>
+    </ul>
+
+    <hr style="border: 0.5px dashed #000000; margin: 40px 0;">
+
+    <h3>5. Types of Instruction Formats</h3>
+    <p>Based on the number of operands, instructions are further classified:</p>
+    
+    <table border="1" style="width: 100%; border-collapse: collapse; text-align: left;">
+        <tr style="background-color: #f2f2f2;">
+            <th style="padding: 10px;">Format Type</th>
+            <th style="padding: 10px;">Description</th>
+            <th style="padding: 10px;">Example</th>
+        </tr>
+        <tr>
+            <td style="padding: 10px;"><b>Zero-Address</b></td>
+            <td style="padding: 10px;">Contains only the Op-Code; no operand is required.</td>
+            <td style="padding: 10px;">STOP</td>
+        </tr>
+        <tr>
+            <td style="padding: 10px;"><b>One-Address</b></td>
+            <td style="padding: 10px;">Requires one Op-Code and one operand (e.g., Load Accumulator).</td>
+            <td style="padding: 10px;">JMP AX</td>
+        </tr>
+        <tr>
+            <td style="padding: 10px;"><b>Two-Address</b></td>
+            <td style="padding: 10px;">Requires one Op-Code and two operands (Source and Destination).</td>
+            <td style="padding: 10px;">ADD A, B</td>
+        </tr>
+    </table>
+
+    <div style="margin-top: 50px; text-align: center; border-top: 1px solid #000000; padding-top: 10px;">
+  
+    </div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Unit 3 - Long Question 5</title>
+</head>
+<body style="background-color: #ffffff; color: #000000; font-family: 'Times New Roman', Times, serif; line-height: 1.8; padding: 50px; max-width: 1000px; margin: auto; text-align: justify; border: 1px solid #000000;">
+
+
+    
+    <h2 style="border-left: 5px solid #000000; padding-left: 15px; margin-top: 40px;">Q5.what is instruction cycle? explain different phases of cpu instruction cycle </h2>
+
+    <hr style="border: 1px solid #000000; margin-bottom: 30px;">
+
+    <h3>1. Definition of Instruction Cycle</h3>
+    <p>
+        The Instruction Cycle (also known as the Fetch-Decode-Execute cycle) is the basic operational process of a computer. It is the process by which a computer retrieves a program instruction from its memory, determines what actions the instruction requires, and carries out those actions. This cycle is repeated continuously by the Central Processing Unit (CPU) from the moment the computer is turned on until it is shut down.
+    </p>
+    
+    
+
+    <h3>2. Phases of the Instruction Cycle</h3>
+    <p>The instruction cycle is divided into several distinct phases. Each phase involves specific registers and components of the CPU.</p>
+
+    <ul style="list-style-type: none; padding-left: 0;">
+        
+        <li style="margin-bottom: 30px; border-bottom: 1px dashed #000000; padding-bottom: 15px;">
+            <b style="font-size: 1.2rem;">Phase 1: The Fetch Phase</b>
+            <p>
+                In this first step, the CPU retrieves the instruction from the system memory (RAM).
+            </p>
+            <ul>
+                <li>The **Program Counter (PC)** holds the address of the next instruction to be fetched.</li>
+                <li>This address is sent to the **Memory Address Register (MAR)**.</li>
+                <li>The Control Unit then sends a "Read" signal to memory.</li>
+                <li>The instruction found at that address is copied into the **Memory Buffer Register (MBR)** and then moved into the **Instruction Register (IR)**.</li>
+                <li>Finally, the Program Counter is incremented so it points to the next instruction in line.</li>
+            </ul>
+        </li>
+
+        <li style="margin-bottom: 30px; border-bottom: 1px dashed #000000; padding-bottom: 15px;">
+            <b style="font-size: 1.2rem;">Phase 2: The Decode Phase</b>
+            <p>
+                Once the instruction is inside the Instruction Register (IR), it must be understood by the CPU.
+            </p>
+            <ul>
+                <li>The **Control Unit (CU)** examines the instruction's Op-code.</li>
+                <li>The CU interprets the bit pattern to determine what operation needs to be performed (e.g., ADD, MOV, JMP).</li>
+                <li>If the instruction requires data from memory (operands), the CPU identifies those addresses during this phase.</li>
+            </ul>
+        </li>
+
+        <li style="margin-bottom: 30px; border-bottom: 1px dashed #000000; padding-bottom: 15px;">
+            <b style="font-size: 1.2rem;">Phase 3: The Execute Phase</b>
+            <p>
+                This is the stage where the actual work is done.
+            </p>
+            <ul>
+                <li>If it is an arithmetic or logical task, the **Arithmetic and Logic Unit (ALU)** performs the calculation.</li>
+                <li>The Control Unit sends signals to the relevant hardware components to carry out the instruction.</li>
+                <li>The results generated during this phase are stored in the **Accumulator** or other registers.</li>
+            </ul>
+        </li>
+
+        <li style="margin-bottom: 30px;">
+            <b style="font-size: 1.2rem;">Phase 4: The Store (Write-back) Phase</b>
+            <p>
+                In the final step, the results of the execution are written back to the memory or saved into a specific register for future use. Once this is finished, the cycle starts all over again with the "Fetch" of the next instruction.
+            </p>
+        </li>
+
+    </ul>
+
+    <h3>3. Summary of Register Roles in the Cycle</h3>
+    <table border="1" style="width: 100%; border-collapse: collapse; text-align: left; margin-top: 10px;">
+        <thead>
+            <tr style="background-color: #f2f2f2;">
+                <th style="padding: 10px;">Register</th>
+                <th style="padding: 10px;">Role in the Instruction Cycle</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td style="padding: 10px;"><b>Program Counter (PC)</b></td>
+                <td style="padding: 10px;">Points to the next instruction to be fetched.</td>
+            </tr>
+            <tr>
+                <td style="padding: 10px;"><b>Instruction Register (IR)</b></td>
+                <td style="padding: 10px;">Holds the current instruction while it is being decoded.</td>
+            </tr>
+            <tr>
+                <td style="padding: 10px;"><b>ALU</b></td>
+                <td style="padding: 10px;">Executes the mathematical and logical instructions.</td>
+            </tr>
+            <tr>
+                <td style="padding: 10px;"><b>Accumulator</b></td>
+                <td style="padding: 10px;">Stores the results produced during the execute phase.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div style="margin-top: 50px; text-align: center; border-top: 1px solid #000000; padding-top: 10px;">
+     
+    </div>
+<div style="padding: 10px;">
+
+    <p><b>i. Which of the following performs the arithmetic and logic operations on data?</b><br>
+    (a) <span style="color: green; font-weight: bold;">ALU</span> &nbsp;&nbsp; (b) Control unit &nbsp;&nbsp; (c) Bus &nbsp;&nbsp; (d) Memory unit</p>
+
+    <p><b>ii. ___________ coordinates and controls the computer system.</b><br>
+    (a) Bus &nbsp;&nbsp; (b) <span style="color: green; font-weight: bold;">Control unit</span> &nbsp;&nbsp; (c) ALU &nbsp;&nbsp; (d) Register</p>
+
+    <p><b>iii. Where are the logical operations performed in the CPU?</b><br>
+    (a) CU &nbsp;&nbsp; (b) Register &nbsp;&nbsp; (c) <span style="color: green; font-weight: bold;">ALU</span> &nbsp;&nbsp; (d) Memory</p>
+
+    <p><b>iv. ___________ is a small memory location available in the CPU to store data temporarily.</b><br>
+    (a) CU &nbsp;&nbsp; (b) <span style="color: green; font-weight: bold;">Register</span> &nbsp;&nbsp; (c) ALU &nbsp;&nbsp; (d) Memory</p>
+
+    <p><b>v. ___________ is the small amount of memory located between main memory and Processor.</b><br>
+    (a) RAM &nbsp;&nbsp; (b) ROM &nbsp;&nbsp; (c) <span style="color: green; font-weight: bold;">Cache</span> &nbsp;&nbsp; (d) PROM</p>
+
+    <p><b>vi. Which of the following cache memories resides inside the microprocessor?</b><br>
+    (a) <span style="color: green; font-weight: bold;">L1 cache</span> &nbsp;&nbsp; (b) L2 cache &nbsp;&nbsp; (c) L3 cache &nbsp;&nbsp; (d) L4 cache</p>
+
+    <p><b>vii. ___________ Register is used in arithmetics and data movement.</b><br>
+    (a) <span style="color: green; font-weight: bold;">Base register</span> &nbsp;&nbsp; (b) Memory buffer register &nbsp;&nbsp; (c) Data register &nbsp;&nbsp; (d) Counter register</p>
+
+    <p><b>viii. Which of the following register has a special role in multiply and divide operations?</b><br>
+    (a) Base register &nbsp;&nbsp; (b) Memory buffer register &nbsp;&nbsp; (c) Data register &nbsp;&nbsp; (d) <span style="color: green; font-weight: bold;">Counter register</span></p>
+
+    <p><b>ix. ___________ register holds either the address of the instruction being executed or the address of the next instruction.</b><br>
+    (a) <span style="color: green; font-weight: bold;">Program counter</span> &nbsp;&nbsp; (b) MBR &nbsp;&nbsp; (c) Data register &nbsp;&nbsp; (d) Counter register</p>
+
+    <p><b>x. System bus connects the Central Processing Unit to ___________ on the motherboard.</b><br>
+    (a) Register &nbsp;&nbsp; (b) <span style="color: green; font-weight: bold;">Main memory</span> &nbsp;&nbsp; (c) ALU &nbsp;&nbsp; (d) Input unit</p>
+
+    <p><b>xi. Which of the following steps, in instruction cycle, interprets the instruction?</b><br>
+    (a) Fetch &nbsp;&nbsp; (b) <span style="color: green; font-weight: bold;">Decode</span> &nbsp;&nbsp; (c) Execute &nbsp;&nbsp; (d) Write-back</p>
+
+    <p><b>xii. ___________ instruction is used when number of statements is to be repeated.</b><br>
+    (a) LD &nbsp;&nbsp; (b) <span style="color: green; font-weight: bold;">LOOP</span> &nbsp;&nbsp; (c) JMP &nbsp;&nbsp; (d) MOV</p>
+
+    <p><b>xiii. ___________ is a microprocessor architecture that is designed to perform a smaller number of types of computer instructions.</b><br>
+    (a) <span style="color: green; font-weight: bold;">RISC</span> &nbsp;&nbsp; (b) CISC &nbsp;&nbsp; (c) DISK &nbsp;&nbsp; (d) LIST</p>
+
+    <p><b>xiv. How many Op-Codes do a Zero-Address instruction has?</b><br>
+    (a) <span style="color: green; font-weight: bold;">1</span> &nbsp;&nbsp; (b) 2 &nbsp;&nbsp; (c) 3 &nbsp;&nbsp; (d) 0</p>
+
+    <p><b>xv. Which of the following is not an arithmetic instruction?</b><br>
+    (a) DIV &nbsp;&nbsp; (b) MUL &nbsp;&nbsp; (c) SUB &nbsp;&nbsp; (d) <span style="color: green; font-weight: bold;">JMP</span></p>
+
+<style>
+    /* Buttons ka Table/Container Style */
+    .custom-nav-section {
+        margin-top: 60px;
+        padding: 30px 0;
+        border-top: 3px double #000;
+        text-align: center;
+        background-color: #f9f9f9; /* Halki si background depth ke liye */
+    }
+
+    .nav-flex {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    /* Common Button Base Style */
+    .btn-action {
+        text-decoration: none;
+        padding: 14px 30px;
+        font-weight: bold;
+        font-family: 'Arial', sans-serif;
+        font-size: 16px;
+        border-radius: 4px;
+        min-width: 160px;
+        display: inline-block;
+        transition: all 0.3s ease;
+        border: 1px solid #444;
+        box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    }
+
+    /* 1. Gray - Left (Previous Lesson) */
+    .btn-left {
+        background-color: #808080; 
+        color: #ffffff !important;
+    }
+
+    /* 2. Silver White - Middle (Home Page) */
+    .btn-mid {
+        background-color: #C0C0C0; 
+        color: #000000 !important;
+    }
+
+    /* 3. Navy Blue - Right (Next Lesson) */
+    .btn-right {
+        background-color: #000080; 
+        color: #ffffff !important;
+    }
+
+    /* Hover Effects */
+    .btn-action:hover {
+        transform: translateY(-3px);
+        box-shadow: 4px 4px 10px rgba(0,0,0,0.3);
+        opacity: 0.9;
+    }
+
+    /* Footer Text */
+    .site-footer-text {
+        margin-top: 20px;
+        font-size: 14px;
+        color: #666;
+        font-style: italic;
+    }
+</style>
+
+<div class="custom-nav-section">
+    <div class="nav-flex">
+        <a href="unit2.html" class="btn-action btn-left">← Previous Lesson</a>
+        
+        <a href="index.html" class="btn-action btn-mid">🏠 Home Page</a>
+        
+        <a href="unit4.html" class="btn-action btn-right">Next Lesson →</a>
+    </div>
+    <p class="site-footer-text">© 2026 Computer Science XI - All Rights Reserved</p>
+</div>
+</body>
+</html>

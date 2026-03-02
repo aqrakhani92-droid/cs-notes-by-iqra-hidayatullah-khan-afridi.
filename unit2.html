@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <header style="background: #2c3e50; color: white; padding: 40px; text-align: center; font-family: sans-serif;">
+    <h1 style="margin: 0;">Unit 2: Computer memory </h1>
+    <p style="font-size: 1.2rem;">Detailed Solution of All Exercise Questions</p>
+    <a href="index.html" style="color: #3498db; text-decoration: none; font-weight: bold;">← Back to Main Menu</a>
+</header>
+
+<main style="max-width: 1000px; margin: 30px auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 5px 25px rgba(0,0,0,0.1); font-family: 'Segoe UI', Tahoma, Geneva, sans-serif;">
+
+    <h2 style="color: #2c3e50; border-bottom: 4px solid #3498db; padding-bottom: 10px;">Part A: Short Answer Questions</h2>
+
+    <div style="margin-bottom: 30px;">
+
+    </div>
+
+    <br><br>
+
+    <div style="margin-bottom: 25px; border-bottom: 1px solid #131212; padding-bottom: 15px;">
+        <strong style="font-size: 1.1rem; color: #131212;">i. What is computer memory?</strong>
+        <br><br>
+        Computer memory is any kind of physical device capable of storing information either temporarily or permanently. Memory devices utilize integrated circuits and are used by operating systems, hardware, and software. <div style="font-family: 'Segoe UI', Arial, sans-serif; line-height: 1.8; color: #2c3e50; padding: 20px; border: 1px solid #ddd; border-radius: 10px; background-color: #fcfcfc;">
+
+    <h3 style="color: #0a0a0a; border-bottom: 2px solid #121213; padding-bottom: 5px;">Classification of Computer Memory</h3>
+    
+    <p>Computer memory ko do main categories mein divide kiya jata hai:</p>
+
+    <div style="margin-bottom: 20px;">
+        <strong style="font-size: 1.2rem; color: #302c29;">1. Primary Memory (Main Memory)</strong>
+        <br>
+        Primary memory wo memory hai jise CPU directly access karta hai. Ye computer ke chalne ke liye intehai zaroori hoti hai.
+        <br><br>
+        <strong>Is ki mazeed do types hain:</strong>
+        <br>• <strong>RAM (Random Access Memory):</strong> Ye volatile hoti hai, yani light jane par data khatam ho jata hai.
+        <br>• <strong>ROM (Read Only Memory):</strong> Ye non-volatile hoti hai aur is mein computer ko start karne ki instructions hoti hain.
+    </div>
+
+    
+
+    <div style="margin-bottom: 10px;">
+        <strong style="font-size: 1.2rem; color: #302d2b;">2. Secondary Memory (Auxiliary Memory)</strong>
+        <br>
+        Secondary memory data ko permanently store karne ke liye istemal hoti hai. Ye CPU se directly connect nahi hoti balki I/O channels ke zariye kaam karti hai.
+        <br><br>
+        <strong>Examples:</strong>
+        <br>• Hard Disk Drive (HDD)
+        <br>• Solid State Drive (SSD)
+        <br>• USB Flash Drives aur Optical Disks (CD/DVD)
+    </div>
+
+</div>
+    </div>
+
+    <div style="margin-bottom: 25px; border-bottom: 1px solid #ddd; padding-bottom: 15px;">
+        <strong style="font-size: 1.1rem; color: #181716;">ii. Define bit, byte and memory word.</strong>
+        <br><br>
+        <strong>Bit:</strong> A bit (binary digit) is the basic unit of information in computing. It represents only one of two values, either '0' or '1'.
+        <br><br>
+        <strong>Byte:</strong> A byte is a unit of data that is eight bits long. It is the unit used to represent a character such as an alphabet, a number, or a special symbol.
+        <br><br>
+        <strong>Memory Word:</strong> A word is simply a fixed-sized group of bits that are handled together by the system. Modern computers usually have a word size of 32 or 64 bits.
+    </div>
+
+    <div style="margin-bottom: 25px; border-bottom: 1px solid #ddd; padding-bottom: 15px;">
+        <strong style="font-size: 1.1rem; color: #0a0a0a;">iii. What is the importance of cache memory in a computer?</strong>
+        <br><br>
+        Cache is an extremely fast memory that is built into a computer processor or located next to it on a separate chip. Its importance lies in improving overall system speed by providing the CPU with frequently used instructions and data quickly, so it doesn't have to wait for the slower RAM.
+    </div>
+
+    <div style="margin-bottom: 25px; border-bottom: 1px solid #ddd; padding-bottom: 15px;">
+        <strong style="font-size: 1.1rem; color: #0f0f0f;">iv. Give some uses of secondary memory.</strong>
+        <br><br>
+        Secondary memory (also called auxiliary storage) is used for permanent storage of data.
+        <br>• It is used to store the operating system and software applications permanently.
+        <br>• It is used to keep user files like documents, photos, and videos safe even when the computer is turned off.
+        <br>• It provides large-scale storage capacity that is not available in primary memory.
+    </div>
+
+    <div style="margin-bottom: 25px; border-bottom: 1px solid #ddd; padding-bottom: 15px;">
+        <strong style="font-size: 1.1rem; color: #1b1918;">v. What is the role of registers in computer?</strong>
+        <br><br>
+        Registers are high-speed temporary storage locations used to hold data and instructions. They reside inside the CPU and help in executing instructions at very high speeds by providing the processor with immediate access to data it is currently working on.
+    </div>
+
+    <div style="margin-bottom: 25px; border-bottom: 1px solid #ddd; padding-bottom: 15px;">
+        <strong style="font-size: 1.1rem; color: #0f0f0f;">vi. Differentiate between DRAM and SRAM.</strong>
+        <br><br>
+        <strong>SRAM (Static RAM):</strong> It is a type of semiconductor memory where data does not need to be refreshed periodically. It is faster and more expensive, mostly used for cache memory.
+        <br><br>
+        <strong>DRAM (Dynamic RAM):</strong> It indicates that data needs to be periodically refreshed to retain its bits. It is slower but cheaper and provides higher storage density, commonly used as main memory in PCs.
+    </div>
+
+    <div style="margin-bottom: 25px; border-bottom: 1px solid #ddd; padding-bottom: 15px;">
+        <strong style="font-size: 1.1rem; color: #302e2e;">vii. Give few characteristics of secondary storage devices.</strong>
+        <br><br>
+        • <strong>Non-volatile:</strong> They retain data even when the power supply is turned off.
+        <br>• <strong>High Capacity:</strong> They can store terabytes of data.
+        <br>• <strong>Cost-Effective:</strong> They provide much cheaper storage per gigabyte compared to primary memory.
+        <br>• <strong>Reusability:</strong> Data can be erased and rewritten multiple times on these devices.
+    </div>
+
+</div>
+<div style="font-family: 'Segoe UI', Arial, sans-serif; line-height: 1.8; color: #2c3e50; padding: 30px; background-color: #ffffff; border: 1px solid #ddd; border-radius: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+
+    <div style="background-color: #0e0d0d; color: white; padding: 20px; border-radius: 10px; margin-bottom: 30px;">
+        <h2 style="margin: 0;">Long Question 1</h2>
+        <p style="margin: 5px 0 0 0; font-size: 1.2rem; font-weight: bold;">
+            Briefly write about the processor internal memory and its types?
+        </p>
+    </div>
+
+    <div style="margin-bottom: 30px;">
+        <h3 style="color: #141414; border-bottom: 2px solid #dfd2d1; display: inline-block; padding-bottom: 5px;">Definition</h3>
+        <p>
+            <b>Processor Internal Memory</b> refers to the high-speed storage locations that are directly built into or located very close to the <b>Central Processing Unit (CPU)</b>. This memory is much faster than the main memory (RAM) and is used to provide the processor with immediate access to the data and instructions it needs to execute tasks.
+        </p>
+    </div>
+
+    <hr style="border: 0; border-top: 1px solid #eee; margin: 30px 0;">
+
+    <h3 style="color: #2c3e50; font-size: 1.5rem; text-align: center; margin-bottom: 25px;">Types of Internal Processor Memory</h3>
+
+    <div style="background-color: #fdf2f2; padding: 20px; border-radius: 10px; margin-bottom: 20px; border-left: 5px solid #e74c3c;">
+        <h4 style="color: #c0392b; margin-top: 0; font-size: 1.3rem;">A. CPU Registers</h4>
+        <p>
+            Registers are the smallest and fastest storage units inside the CPU. They hold data bits that the processor is currently working on.
+        </p>
+        
+        <br>
+        <p><b>Detailed Types of Registers:</b></p>
+        <ul style="list-style-type: none; padding-left: 10px;">
+            <li style="margin-bottom: 10px;"><b>1. Accumulator Register (AC):</b> It stores the results of arithmetic and logical operations.</li>
+            <li style="margin-bottom: 10px;"><b>2. Instruction Register (IR):</b> It holds the instruction that is currently being executed.</li>
+            <li style="margin-bottom: 10px;"><b>3. Program Counter (PC):</b> It stores the memory address of the next instruction to be fetched.</li>
+            <li style="margin-bottom: 10px;"><b>4. Memory Address Register (MAR):</b> It holds the address of the location in memory where data is to be read or written.</li>
+            <li style="margin-bottom: 10px;"><b>5. Memory Buffer Register (MBR):</b> It stores the actual data being transferred to or from the memory.</li>
+        </ul>
+    </div>
+
+    <div style="background-color: #bec9be; padding: 20px; border-radius: 10px; margin-bottom: 20px; border-left: 5px solid #27ae60;">
+        <h4 style="color: #101111; margin-top: 0; font-size: 1.3rem;">B. Cache Memory</h4>
+        <p>
+            Cache is a high-speed storage area for temporary data. It sits between the CPU and the RAM to reduce the time it takes to access data.
+        </p>
+        <br>
+        <p><b>The Three Levels of Cache:</b></p>
+        <div style="margin-left: 15px;">
+            <p><b>• Level 1 (L1) Cache:</b> Built directly inside the CPU core. It is the fastest but has the smallest capacity.</p>
+            <p><b>• Level 2 (L2) Cache:</b> Located on the processor chip but outside the core. It is larger than L1 but slightly slower.</p>
+            <p><b>• Level 3 (L3) Cache:</b> Shared among all processor cores. It is the slowest of the three levels but has the largest capacity.</p>
+        </div>
+    </div>
+
+</div>
+<div style="font-family: 'Segoe UI', Arial, sans-serif; line-height: 1.8; color: #2c3e50; padding: 30px; background-color: #ffffff; border: 1px solid #ddd; border-radius: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+
+    <div style="background-color: #f0faf4; color: white; padding: 20px; border-radius: 10px; margin-bottom: 30px;">
+        <h2 style="margin: 0;">Long Question 2</h2>
+        <p style="margin: 5px 0 0 0; font-size: 1.2rem; font-weight: bold;">
+            Explain RAM and ROM along with their types in detail?
+        </p>
+    </div>
+
+    <p>
+        Primary memory is the main area in a computer where data is stored for quick access by the processor. It is divided into two main categories: <b>Random Access Memory (RAM)</b> and <b>Read-Only Memory (ROM)</b>.
+    </p>
+
+    <br>
+
+    <div style="background-color: #dbd5d5; padding: 25px; border-radius: 10px; margin-bottom: 30px; border-left: 6px solid #27ae60;">
+        <h3 style="color: #0b0c0c; margin-top: 0; font-size: 1.5rem;">1. RAM (Random Access Memory)</h3>
+        <p>
+            RAM is a <b>volatile</b> memory, meaning it loses its stored information when the power is turned off. It is used to store data and programs that the CPU is currently using to perform tasks.
+        </p>
+        
+        
+
+        <h4 style="color: #050505; margin-bottom: 10px;">Detailed Types of RAM:</h4>
+        
+        <div style="margin-bottom: 15px;">
+            <strong style="color: #f3fcf7;">A. SRAM (Static RAM):</strong>
+            <br>
+            SRAM uses flip-flops to store each bit of data. It is called "static" because it does not need to be refreshed periodically to maintain its data. It is much faster and more expensive than DRAM, which is why it is primarily used for the processor's <b>Cache memory</b>.
+        </div>
+
+        <div style="margin-bottom: 15px;">
+            <strong style="color: #0d0e0d;">B. DRAM (Dynamic RAM):</strong>
+            <br>
+            DRAM stores data in capacitors. Because capacitors leak charge, DRAM must be refreshed (recharged) thousands of times per second to keep the data intact. It is slower but much cheaper and has higher density, making it the standard choice for <b>Main Memory</b> in PCs.
+        </div>
+
+        <div style="margin-left: 20px; padding: 10px; border-top: 1px solid #d4edda;">
+            <p><b>Sub-types of DRAM:</b></p>
+            <p>• <b>SDRAM (Synchronous DRAM):</b> It is synchronized with the system clock, allowing the processor. therefore, it operate at much greater speeds than non-synchronous RAM
+<div style="font-family: 'Segoe UI', Arial, sans-serif; line-height: 1.8; color: #2c3e50; padding: 25px; background-color: #f4f7f6; border-left: 6px solid #2980b9; border-radius: 8px; margin-bottom: 20px;">
+
+    <h3 style="color: #161616; margin-top: 0; font-size: 1.5rem;">2. DDR SDRAM (Double Data Rate SDRAM)</h3>
+    
+    <p>
+        <b>DDR SDRAM</b> is an advanced version of Synchronous DRAM. It is designed to transfer data much faster than standard SDRAM by sending data on both the <b>rising</b> and <b>falling edges</b> of the processor's clock signal.
+    </p>
+
+    
+
+    <br>
+
+    <div style="background-color: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+        <h4 style="color: #c0392b; margin-top: 0;">How it Works:</h4>
+        <p>
+            While standard SDRAM only transfers data once per clock cycle, DDR SDRAM effectively <b>doubles the bandwidth</b> without increasing the clock frequency. This allows the computer to handle much more data at the same time, making it essential for modern high-speed computing.
+        </p>
+
+        <hr style="border: 0; border-top: 1px solid #eee; margin: 15px 0;">
+
+        <h4 style="color: #c0392b;">Evolution of DDR:</h4>
+        <p>Over the years, DDR technology has evolved into several generations, each being faster and more energy-efficient than the last:</p>
+        
+        <ul style="list-style-type: circle; margin-left: 20px;">
+            <li><b>DDR2:</b> Improved speed and reduced power consumption compared to the original DDR.</li>
+            <li><b>DDR3:</b> Further increased the data transfer rate and lowered the voltage.</li>
+            <li><b>DDR4:</b> The most widely used standard today, offering very high speeds and reliability.</li>
+            <li><b>DDR5:</b> The latest generation, providing massive bandwidth for next-generation processors and gaming.</li>
+        </ul>
+    </div>
+
+</div>
+
+
+    <div style="background-color: #f4f4f4; padding: 20px; border-left: 5px solid #2c3e50; margin-bottom: 25px;">
+        <h2 style="color: #0d0d0e; margin: 0;">Question 3:</h2>
+        <p style="font-size: 1.2em; font-weight: bold; margin-top: 10px;">
+            What is meant by secondary storage devices? Also explain the difference between sequential and random (direct) access memory.
+        </p>
+    </div>
+
+    <hr>
+
+    <div style="padding: 10px; line-height: 1.6;">
+        <h2 style="color: #0e0d0d; border-bottom: 2px solid #0e0d0d; display: inline-block;">1. Secondary Storage Devices</h2>
+        <br><br>
+        <strong>Definition:</strong><br>
+        Secondary storage, also known as <b>auxiliary storage</b>, <b>external storage</b>, or <b>backing storage</b>, is used to hold data or information permanently. Unlike primary memory (RAM), it is <b>non-volatile</b>, meaning it does not lose data when the power is turned off. It lies outside the CPU.
+        <br><br>
+        
+        <strong>Characteristics of Secondary Storage:</strong><br>
+        <ul>
+            <li><b>Non-volatile:</b> Data is preserved even without power.</li>
+            <li><b>High Capacity:</b> Storage ranges from Gigabytes to many Terabytes.</li>
+            <li><b>Cost-Effective:</b> It is much cheaper per unit of storage compared to main memory.</li>
+            <li><b>Reusable:</b> Data can be erased and overwritten multiple times.</li>
+        </ul>
+        <br>
+        <strong>Examples:</strong> Hard Disk Drives (HDD), SSDs, Compact Disks (CD), DVDs, and Flash Drives.
+    </div>
+
+    
+    <br><br>
+
+    <div style="padding: 10px;">
+        <h2 style="color: #161616; border-bottom: 2px solid #141413; display: inline-block;">2. Sequential Access vs. Direct (Random) Access</h2>
+        <p>Secondary storage devices are categorized by how they access data:</p>
+        <br>
+
+        
+        <table border="1" cellpadding="12" style="width: 100%; border-collapse: collapse; text-align: left; font-family: Arial, sans-serif;">
+            <thead>
+                <tr style="background-color: #121213; color: white;">
+                    <th style="width: 50%;">Sequential Access Storage</th>
+                    <th style="width: 50%;">Direct (Random) Access Storage</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Data is stored and read in a <b>fixed or linear order</b>.</td>
+                    <td>Data is stored and read <b>directly</b> from any location on the device.</td>
+                </tr>
+                <tr style="background-color: #f9f9f9;">
+                    <td>To reach a specific record, the system must scan through all previous records (indirect retrieval).</td>
+                    <td>Information retrieval is <b>direct</b> without having to scan a series of records.</td>
+                </tr>
+                <tr>
+                    <td><b>Efficiency:</b> Less efficient for accessing specific pieces of data quickly.</td>
+                    <td><b>Efficiency:</b> Highly efficient for jumping to specific data points.</td>
+                </tr>
+                <tr style="background-color: #f9f9f9;">
+                    <td><b>Cost:</b> Usually a less expensive storage mechanism.</td>
+                    <td><b>Cost:</b> Generally a more expensive and complex mechanism.</td>
+                </tr>
+                <tr>
+                    <td><b>Examples:</b> Magnetic Tapes, Audio/Video Cassettes.</td>
+                    <td><b>Examples:</b> Hard Disks (HDD), SSDs, CDs, and Flash Memory.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <br><br>
+
+    <div style="background-color: #ecf0f1; padding: 15px; border-radius: 8px; font-style: italic;">
+        Note: While sequential access is slower for finding specific files, it remains useful for large-scale backups where data is processed in bulk. Direct access is the standard for modern computing and operating systems.
+    </div>
+
+
+
+    <div style="font-family: Arial, sans-serif; line-height: 1.8; color: #333; max-width: 900px; margin: auto;">
+
+        <h1 style="text-align: center; color: #2c3e50; border-bottom: 3px solid #e67e22; padding-bottom: 10px;">
+            Types of Secondary Storage Devices
+        </h1>
+        <br>
+
+        <div style="margin-bottom: 30px; padding: 15px; border: 1px solid #ddd; border-radius: 10px;">
+            <h2 style="color: #e67e22;">1. Magnetic Storage Devices</h2>
+            <p>Ye devices magnetic patterns ka istemal karti hain data ko store karne ke liye.</p>
+            
+            <h3>(a) Magnetic Tape</h3>
+            <p>
+                Ye purani technology hai jo 50 saal se zyada arsay se istemal ho rahi hai. Ye ek thin plastic ribbon par mushtamil hoti hai jis par magnetic coating hoti hai. 
+                <br><b>Key Point:</b> Ye <b>Sequential Access</b> istemal karti hai (yani data ko line wise check karti hai).
+            </p>
+
+            <h3>(b) Hard Disk Drive (HDD)</h3>
+            <p>
+                HDD computer ka main storage device hai. Is mein metal ke "Platters" hote hain jo bohot tezi se ghumte hain. 
+                <br><b>Key Point:</b> Ye <b>Direct Access</b> provide karti hai aur iski capacity Terabytes (TB) mein hoti hai.
+            </p>
+            
+        </div>
+
+        <br>
+
+        <div style="margin-bottom: 30px; padding: 15px; border: 1px solid #ddd; border-radius: 10px; background-color: #fdfefe;">
+            <h2 style="color: #2980b9;">2. Optical Storage Devices</h2>
+            <p>In devices mein data ko read aur write karne ke liye <b>Laser Beam</b> ka istemal kiya jata hai.</p>
+
+            <table border="0" cellpadding="10" style="width: 100%;">
+                <tr>
+                    <td style="width: 33%; vertical-align: top;">
+                        <b>CD (Compact Disk):</b><br>
+                        Shuru mein sirf audio ke liye thi, ab is mein 700MB tak data aa sakta hai.
+                    </td>
+                    <td style="width: 33%; vertical-align: top;">
+                        <b>DVD (Digital Versatile Disk):</b><br>
+                        Is mein 4GB se 16GB tak data store ho sakta hai. Ye high-quality videos ke liye behtar hai.
+                    </td>
+                    <td style="width: 33%; vertical-align: top;">
+                        <b>Blu-Ray Disk:</b><br>
+                        Ye DVD ka successor hai. Is mein 25GB se 100GB tak data aa sakta hai kyunki ye <b>Blue Laser</b> use karti hai.
+                    </td>
+                </tr>
+            </table>
+            
+        </div>
+
+        <br>
+
+        <div style="margin-bottom: 30px; padding: 15px; border: 1px solid #ddd; border-radius: 10px; background-color: #f4f4f4;">
+            <h2 style="color: #27ae60;">3. Flash Memory (Chip Storage)</h2>
+            <p>Ye modern storage hai jis mein koi moving part nahi hota, is liye ye bohot fast aur durable hoti hai.</p>
+
+            <ul>
+                <li>
+                    <b>USB Flash Drives:</b> Inhein "Thumb drives" bhi kehte hain. Ye portable hoti hain aur asani se computer ke USB port mein lag jati hain.
+                </li>
+                <br>
+                <li>
+                    <b>Memory Cards (SD Cards):</b> Ye bohot chote size ke hote hain aur zyada tar Mobile Phones aur Digital Cameras mein istemal hote hain.
+                </li>
+                <br>
+                <li>
+                    <b>SSD (Solid State Drive):</b> Ye HDD ka fast aur modern badal hai. Is mein data chips par store hota hai, jis se computer ki speed bohot barh jati hai.
+                </li>
+            </ul>
+            
+        </div>
+
+        <br>
+
+        <div style="background-color: #ecf5f5; color: rgb(12, 12, 12); padding: 20px; border-radius: 10px;">
+            <h3 style="margin-top: 0;">Quick Summary of Flash Memory:</h3>
+            <hr>
+            * <b>Portability:</b> Kahin bhi le jana asan hai.<br>
+            * <b>Durability:</b> Girne par asani se kharab nahi hoti.<br>
+            * <b>Speed:</b> Traditional hard disks se bohot zyada fast hai.
+        </div>
+
+    </div>
+
+   <br>
+
+    <div style="background-color: #2c3e50; color: white; padding: 20px; border-radius: 10px; margin-bottom: 30px;">
+        <h2 style="margin: 0;">Question 4:</h2>
+        <p style="font-size: 1.1em; margin-top: 10px;">
+            Describe the following along with their advantages and disadvantages:<br>
+            (a) Magnetic Tapes &nbsp; (b) Magnetic Disks &nbsp; (c) Optical Disks (CD, DVD, Blu-ray)
+        </p>
+    </div>
+
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Computer Science - Unit 2 Notes</title>
+</head>
+<body style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.7; color: #333; max-width: 950px; margin: auto; padding: 20px; background-color: #f4f7f6;">
+
+    <div style="background-color: #fff; padding: 40px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+        
+        <h1 style="color: #2c3e50; border-bottom: 3px solid #3498db; padding-bottom: 15px; text-align: center;">Question 4: Types of Secondary Storage</h1>
+
+        <section style="margin-top: 40px;">
+            <h2 style="color: #e67e22; background: #fff3e0; padding: 10px 20px; border-radius: 5px;">(a) Magnetic Tapes</h2>
+            <p>
+                Magnetic tape is a storage medium consisting of a thin, flexible plastic ribbon coated with a magnetizable material. It is primarily used for <b>backups</b> and archival data. It utilizes a <b>Sequential Access</b> mechanism, meaning data must be read in a linear order from the beginning to find a specific file.
+            </p>
+            
+            <br>
+            <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+                <div style="flex: 1; min-width: 300px; border: 1px solid #ffe0b2; padding: 15px; border-radius: 8px;">
+                    <h4 style="color: #e67e22; margin-top: 0;">Advantages:</h4>
+                    <ul>
+                        <li><b>Low Cost:</b> The most inexpensive storage medium per Gigabyte.</li>
+                        <li><b>High Capacity:</b> Modern tapes can store up to 30 Terabytes of data.</li>
+                        <li><b>Durability:</b> If stored properly, tapes can last for decades.</li>
+                    </ul>
+                </div>
+                <div style="flex: 1; min-width: 300px; border: 1px solid #ffe0b2; padding: 15px; border-radius: 8px;">
+                    <h4 style="color: #d35400; margin-top: 0;">Disadvantages:</h4>
+                    <ul>
+                        <li><b>Slow Access:</b> Very slow for finding specific files due to sequential access.</li>
+                        <li><b>Vulnerability:</b> Easily damaged by dust, heat, or magnetic fields.</li>
+                        <li><b>Special Hardware:</b> Requires expensive tape drives to read and write.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <hr style="margin: 40px 0; border: 0; border-top: 1px solid #eee;">
+
+        <section>
+            <h2 style="color: #2980b9; background: #e1f5fe; padding: 10px 20px; border-radius: 5px;">(b) Magnetic Disks (HDD)</h2>
+            <p>
+                Magnetic disks, such as Hard Disk Drives (HDD), consist of rotating metal <b>platters</b>. Data is stored on these platters in concentric circles called <b>tracks</b>, which are further divided into <b>sectors</b>. They use <b>Direct (Random) Access</b>, allowing the read/write head to move immediately to any location on the disk.
+            </p>
+            
+            <br>
+            <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+                <div style="flex: 1; min-width: 300px; border: 1px solid #b3e5fc; padding: 15px; border-radius: 8px;">
+                    <h4 style="color: #2980b9; margin-top: 0;">Advantages:</h4>
+                    <ul>
+                        <li><b>High Speed:</b> Much faster data retrieval than magnetic tapes.</li>
+                        <li><b>Direct Access:</b> Can jump to any file instantly.</li>
+                        <li><b>Storage:</b> Large capacities (up to 20TB+) suitable for operating systems.</li>
+                        <li><b>Reusable:</b> Data can be overwritten millions of times.</li>
+                    </ul>
+                </div>
+                <div style="flex: 1; min-width: 300px; border: 1px solid #b3e5fc; padding: 15px; border-radius: 8px;">
+                    <h4 style="color: #c0392b; margin-top: 0;">Disadvantages:</h4>
+                    <ul>
+                        <li><b>Fragile:</b> Contains moving parts; dropping it can cause a "Head Crash."</li>
+                        <li><b>Heat & Noise:</b> Produces physical heat and spinning noise.</li>
+                        <li><b>External Interference:</b> Magnetic fields can corrupt the data.</li>
+                    </ul>
+                </div>
+            </div>
+        
+       <br>
+
+    <div style="background: white; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); padding: 30px; border-top: 6px solid #8e44ad;">
+        <h2 style="color: #8e44ad; margin-top: 0; border-bottom: 2px solid #eee; padding-bottom: 10px;">(c) Optical Disks (CD, DVD, Blu-ray)</h2>
+        
+        <p>Optical disks are flat, circular storage media that use <b>Laser Beam</b> technology to read and write data. They are categorized based on their storage capacity and the type of laser used.</p>
+
+        <div style="margin-bottom: 20px;">
+            <h3 style="color: #2980b9;">1. CD (Compact Disk)</h3>
+            <p>The oldest form of optical storage. It uses a <b>Red Laser</b>. Standard capacity is <b>700 MB</b>. It is mostly used for audio and small software files.</p>
+
+            <h3 style="color: #d35400;">2. DVD (Digital Versatile Disk)</h3>
+            <p>A higher-density disk that also uses a <b>Red Laser</b> but with a shorter wavelength, allowing more data to be packed. Standard capacity is <b>4.7 GB to 8.5 GB</b>. It is the standard for movies.</p>
+
+            <h3 style="color: #6c5ce7;">3. Blu-ray Disk (BD)</h3>
+            <p>The most advanced optical disk. It uses a <b>Blue-Violet Laser</b>. Because blue light has a shorter wavelength than red light, it can focus on much smaller "pits," allowing for massive data storage. Standard capacity is <b>25 GB to 100 GB</b>. It is used for High-Definition (HD) and 4K video.</p>
+        </div>
+
+        
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 25px;">
+            
+            <div style="background-color: #f5f0ff; border-left: 5px solid #8e44ad; padding: 15px; border-radius: 5px;">
+                <h4 style="color: #8e44ad; margin-top: 0;">Advantages</h4>
+                <ul style="padding-left: 20px;">
+                    <li><b>High Portability:</b> Very thin and lightweight, making them easy to distribute.</li>
+                    <li><b>Inexpensive:</b> Very low cost to mass-produce compared to hard drives.</li>
+                    <li><b>Durability:</b> They are not affected by magnetic fields or water damage.</li>
+                    <li><b>Longevity:</b> If kept away from scratches, they can preserve data for a long time.</li>
+                </ul>
+            </div>
+
+            <div style="background-color: #fff9f0; border-left: 5px solid #f39c12; padding: 15px; border-radius: 5px;">
+                <h4 style="color: #d35400; margin-top: 0;">Disadvantages</h4>
+                <ul style="padding-left: 20px;">
+                    <li><b>Fragility:</b> Extremely prone to surface scratches which cause data skipping or loss.</li>
+                    <li><b>Slow Speed:</b> Data transfer rates are significantly slower than Magnetic Disks (HDDs).</li>
+                    <li><b>Limited Capacity:</b> Even Blu-ray (100GB) is small compared to modern HDDs (20TB).</li>
+                    <li><b>Obsolete:</b> Many modern computers no longer come with optical drives.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div style="margin-top: 30px; padding: 15px; background-color: #f8f9fa; border-radius: 8px; text-align: center; border: 1px solid #ddd;">
+            <p style="margin: 0;"><b>Summary of Capacities:</b><br>
+            CD (700 MB) &lt; DVD (4.7 GB) &lt; Blu-ray (25 GB - 100 GB)</p>
+        </div>
+    </div>
+
+</body>
+</html>
+
+            <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+                <div style="flex: 1; min-width: 300px; border: 1px solid #e1bee7; padding: 15px; border-radius: 8px;">
+                    <h4 style="color: #8e44ad; margin-top: 0;">Advantages:</h4>
+                    <ul>
+                        <li><b>Portability:</b> Very thin, lightweight, and easy to carry.</li>
+                        <li><b>Data Stability:</b> Not affected by magnetic fields or water.</li>
+                        <li><b>Cost:</b> Extremely cheap to mass-produce for movies or software.</li>
+                    </ul>
+                </div>
+                <div style="flex: 1; min-width: 300px; border: 1px solid #e1bee7; padding: 15px; border-radius: 8px;">
+                    <h4 style="color: #d35400; margin-top: 0;">Disadvantages:</h4>
+                    <ul>
+                        <li><b>Scratches:</b> Surface scratches can make the data unreadable.</li>
+                        <li><b>Lower Capacity:</b> Cannot compete with modern HDDs or SSDs for large storage.</li>
+                        <li><b>Slow Read Speed:</b> Much slower than Magnetic Disks.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </div>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flash Memory - Computer Science Notes</title>
+</head>
+<body style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 900px; margin: auto; padding: 20px; background-color: #fdfdfd;">
+
+    <div style="background-color: #ffffff; padding: 35px; border-radius: 15px; box-shadow: 0 8px 25px rgba(0,0,0,0.08); border-top: 8px solid #27ae60;">
+        
+        <h2 style="color: #27ae60; margin-top: 0; border-bottom: 2px solid #eee; padding-bottom: 15px;">
+            Question 5: Describe the Advantages and Disadvantages of Flash Memory.
+        </h2>
+
+        <div style="margin-top: 20px;">
+            <p>
+                <b>Flash Memory</b> is a type of non-volatile, electronic computer storage chip that can be electrically erased and reprogrammed. Unlike Hard Disks or Optical Disks, it has <b>no moving parts</b>. Common examples include <b>USB Flash Drives</b>, <b>Memory Cards (SD Cards)</b>, and <b>Solid State Drives (SSD)</b>.
+            </p>
+        </div>
+
+        
+
+        <br>
+
+        <div style="background-color: #f0fff4; border: 1px solid #c6f6d5; padding: 20px; border-radius: 8px; margin-bottom: 20px;">
+            <h3 style="color: #22863a; margin-top: 0;">Advantages of Flash Memory</h3>
+            <ul style="margin-bottom: 0;">
+                <li><b>Durability:</b> Since there are no moving parts, it is highly resistant to physical shock, drops, and vibration.</li>
+                <li><b>Speed:</b> It offers much faster data access and transfer speeds compared to Magnetic or Optical storage.</li>
+                <li><b>Portability:</b> Devices like USB sticks and SD cards are extremely small and lightweight, fitting easily into pockets.</li>
+                <li><b>Power Efficiency:</b> It consumes very little power, which helps extend the battery life of laptops and smartphones.</li>
+                <li><b>Silent Operation:</b> It operates completely silently because it lacks the spinning motors found in HDDs.</li>
+            </ul>
+        </div>
+
+        <div style="background-color: #fff5f5; border: 1px solid #feb2b2; padding: 20px; border-radius: 8px;">
+            <h3 style="color: #c53030; margin-top: 0;">Disadvantages of Flash Memory</h3>
+            <ul style="margin-bottom: 0;">
+                <li><b>Cost:</b> Per Gigabyte, flash memory (especially high-end SSDs) is more expensive than traditional Magnetic Hard Disks.</li>
+                <li><b>Limited Write Cycles:</b> Flash memory has a finite number of "write and erase" cycles. Over many years of heavy use, the cells can eventually wear out.</li>
+                <li><b>Capacity:</b> While catching up, very high-capacity flash storage (like 16TB+) is significantly more expensive than equivalent HDDs.</li>
+                <li><b>Easily Lost:</b> Because USB drives and SD cards are so small, they are very easy to misplace or lose physically.</li>
+            </ul>
+        </div>
+
+        <div style="margin-top: 30px; padding: 15px; background-color: #f8f9fa; border-left: 5px solid #27ae60; font-style: italic; font-size: 0.95em;">
+            <b>Note for Students:</b> Flash memory is rapidly replacing Magnetic Disks in modern computing due to its superior speed and reliability, particularly in the form of SSDs (Solid State Drives).      </div>
+
+      <br>
+<div style="font-family: 'Segoe UI', Arial, sans-serif; line-height: 1.6; color: #2c3e50; padding: 30px; background-color: #ffffff; border: 2px solid #2c3e50; border-radius: 15px; max-width: 850px; margin: auto; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+
+    <div style="text-align: center; border-bottom: 3px solid #2c3e50; margin-bottom: 30px; padding-bottom: 10px;">
+        <h2 style="margin: 0; color: #2c3e50; text-transform: uppercase;">Unit 2: Computer Memory</h2>
+        <p style="margin: 5px 0; color: #e67e22; font-weight: bold;">Q1. Select the best choice for the following MCQs.</p>
+    </div>
+
+    <div style="margin-bottom: 20px; padding: 10px; background-color: #f9f9f9; border-radius: 8px;">
+        <p style="font-weight: bold; margin-bottom: 10px;">i. __________ memory holds data and programs not currently in use and provides long-term storage.</p>
+        <div style="margin-left: 20px;">
+            (a) Primary &nbsp;&nbsp; <span style="color: #27ae60; font-weight: bold; border: 1px solid #27ae60; padding: 2px 5px; border-radius: 4px;">(b) Secondary</span> &nbsp;&nbsp; (c) Main &nbsp;&nbsp; (d) Internal
+        </div>
+    </div>
+
+    <div style="margin-bottom: 20px; padding: 10px;">
+        <p style="font-weight: bold; margin-bottom: 10px;">ii. __________ is the smallest amount of memory a computer can hold?</p>
+        <div style="margin-left: 20px;">
+            (a) Byte &nbsp;&nbsp; (b) KB &nbsp;&nbsp; <span style="color: #27ae60; font-weight: bold; border: 1px solid #27ae60; padding: 2px 5px; border-radius: 4px;">(c) Bit</span> &nbsp;&nbsp; (d) MB
+        </div>
+    </div>
+
+    <div style="margin-bottom: 20px; padding: 10px; background-color: #f9f9f9; border-radius: 8px;">
+        <p style="font-weight: bold; margin-bottom: 10px;">iii. Which of the following is the fastest memory?</p>
+        <div style="margin-left: 20px;">
+            (a) RAM &nbsp;&nbsp; (b) ROM &nbsp;&nbsp; <span style="color: #27ae60; font-weight: bold; border: 1px solid #27ae60; padding: 2px 5px; border-radius: 4px;">(c) Cache memory</span> &nbsp;&nbsp; (d) PROM
+        </div>
+    </div>
+
+    <div style="margin-bottom: 20px; padding: 10px;">
+        <p style="font-weight: bold; margin-bottom: 10px;">iv. How much is 1 Mega Byte memory equal to?</p>
+        <div style="margin-left: 20px;">
+            <span style="color: #27ae60; font-weight: bold; border: 1px solid #27ae60; padding: 2px 5px; border-radius: 4px;">(a) 1024 K Bytes</span> &nbsp;&nbsp; (b) 1000 K Bytes &nbsp;&nbsp; (c) 1024 K Bits &nbsp;&nbsp; (d) 1024 G Bytes
+        </div>
+    </div>
+
+    <div style="margin-bottom: 20px; padding: 10px; background-color: #f9f9f9; border-radius: 8px;">
+        <p style="font-weight: bold; margin-bottom: 10px;">v. Which material is used to make memory chips?</p>
+        <div style="margin-left: 20px;">
+            (a) Iron &nbsp;&nbsp; (b) Gold &nbsp;&nbsp; (c) Silver &nbsp;&nbsp; <span style="color: #27ae60; font-weight: bold; border: 1px solid #27ae60; padding: 2px 5px; border-radius: 4px;">(d) Silicon</span>
+        </div>
+    </div>
+
+    <div style="margin-bottom: 20px; padding: 10px;">
+        <p style="font-weight: bold; margin-bottom: 10px;">vi. Which of the following is volatile memory?</p>
+        <div style="margin-left: 20px;">
+            <span style="color: #27ae60; font-weight: bold; border: 1px solid #27ae60; padding: 2px 5px; border-radius: 4px;">(a) RAM</span> &nbsp;&nbsp; (b) ROM &nbsp;&nbsp; (c) PROM &nbsp;&nbsp; (d) EEPROM
+        </div>
+    </div>
+
+    <div style="margin-bottom: 20px; padding: 10px; background-color: #f9f9f9; border-radius: 8px;">
+        <p style="font-weight: bold; margin-bottom: 10px;">vii. Which of the following is called internal processor memory?</p>
+        <div style="margin-left: 20px;">
+            (a) RAM &nbsp;&nbsp; (b) ROM &nbsp;&nbsp; <span style="color: #27ae60; font-weight: bold; border: 1px solid #27ae60; padding: 2px 5px; border-radius: 4px;">(c) Cache</span> &nbsp;&nbsp; (d) DRAM
+        </div>
+    </div>
+
+    <div style="margin-bottom: 20px; padding: 10px;">
+        <p style="font-weight: bold; margin-bottom: 10px;">viii. __________ has the highest storage capacity.</p>
+        <div style="margin-left: 20px;">
+            (a) DVD &nbsp;&nbsp; <span style="color: #27ae60; font-weight: bold; border: 1px solid #27ae60; padding: 2px 5px; border-radius: 4px;">(b) Blu-Ray Disk</span> &nbsp;&nbsp; (c) CD &nbsp;&nbsp; (d) Zip disk
+        </div>
+    </div>
+
+    <div style="margin-bottom: 20px; padding: 10px; background-color: #f9f9f9; border-radius: 8px;">
+        <p style="font-weight: bold; margin-bottom: 10px;">ix. __________ is a type of optical storage?</p>
+        <div style="margin-left: 20px;">
+            (a) Hard disk &nbsp;&nbsp; <span style="color: #27ae60; font-weight: bold; border: 1px solid #27ae60; padding: 2px 5px; border-radius: 4px;">(b) Blu-Ray Disk</span> &nbsp;&nbsp; (c) Floppy disk &nbsp;&nbsp; (d) Zip disk
+        </div>
+    </div>
+
+    <div style="margin-bottom: 20px; padding: 10px;">
+        <p style="font-weight: bold; margin-bottom: 10px;">x. Which of the following is a sequential access storage device?</p>
+        <div style="margin-left: 20px;">
+            (a) Magnetic disk &nbsp;&nbsp; (b) Blu-Ray disk &nbsp;&nbsp; <span style="color: #27ae60; font-weight: bold; border: 1px solid #27ae60; padding: 2px 5px; border-radius: 4px;">(c) Magnetic tape</span> &nbsp;&nbsp; (d) Zip disk
+        </div>
+    </div>
+
+    <div style="margin-top: 30px; text-align: center; background-color: #2c3e50; color: white; padding: 10px; border-radius: 8px;">
+        Note: Correct options are highlighted in <b>GREEN</b>.
+        <br>
+    </div>
+</div>
+<style>
+    /* Buttons ka Table/Container Style */
+    .custom-nav-section {
+        margin-top: 60px;
+        padding: 30px 0;
+        border-top: 3px double #000;
+        text-align: center;
+        background-color: #f9f9f9; /* Halki si background depth ke liye */
+    }
+
+    .nav-flex {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    /* Common Button Base Style */
+    .btn-action {
+        text-decoration: none;
+        padding: 14px 30px;
+        font-weight: bold;
+        font-family: 'Arial', sans-serif;
+        font-size: 16px;
+        border-radius: 4px;
+        min-width: 160px;
+        display: inline-block;
+        transition: all 0.3s ease;
+        border: 1px solid #444;
+        box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    }
+
+    /* 1. Gray - Left (Previous Lesson) */
+    .btn-left {
+        background-color: #808080; 
+        color: #ffffff !important;
+    }
+
+    /* 2. Silver White - Middle (Home Page) */
+    .btn-mid {
+        background-color: #C0C0C0; 
+        color: #000000 !important;
+    }
+
+    /* 3. Navy Blue - Right (Next Lesson) */
+    .btn-right {
+        background-color: #000080; 
+        color: #ffffff !important;
+    }
+
+    /* Hover Effects */
+    .btn-action:hover {
+        transform: translateY(-3px);
+        box-shadow: 4px 4px 10px rgba(0,0,0,0.3);
+        opacity: 0.9;
+    }
+
+    /* Footer Text */
+    .site-footer-text {
+        margin-top: 20px;
+        font-size: 14px;
+        color: #666;
+        font-style: italic;
+    }
+</style>
+
+<div class="custom-nav-section">
+    <div class="nav-flex">
+        <a href="unit1.html" class="btn-action btn-left">← Previous Lesson</a>
+        
+        <a href="index.html" class="btn-action btn-mid">🏠 Home Page</a>
+        
+        <a href="unit3.html" class="btn-action btn-right">Next Lesson →</a>
+    </div>
+    <p class="site-footer-text">© 2026 Computer Science XI - All Rights Reserved</p>
+</div>
+
+</body>
+</html>

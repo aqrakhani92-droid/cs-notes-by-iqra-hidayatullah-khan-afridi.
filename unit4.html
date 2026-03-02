@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <header style="background: #345464; color: rgb(247, 243, 243); padding: 40px; text-align: center; font-family: sans-serif;">
+    <h1 style="margin: 0;">Unit 4:Inside system unit</h1>
+    <p style="font-size: 1.2rem;">Detailed Solution of All Exercise Questions</p>
+    <a href="index.html" style="color: #3498db; text-decoration: none; font-weight: bold;">← Back to Main Menu</a>
+</header>
+
+<main style="max-width: 1000px; margin: 30px auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 5px 25px rgba(0,0,0,0.1); font-family: 'Segoe UI', Tahoma, Geneva, sans-serif;">
+
+    <h2 style="color: #2c3e50; border-bottom: 4px solid #3498db; padding-bottom: 10px;">Part A: Short Answer Questions</h2>
+
+    <div style="margin-bottom: 30px;">
+        <p><b>Q1. Differentiate between CPU and System unit.</b></p>
+        <p><b>CPU:</b><br>
+        The Central Processing Unit is a small chip on the motherboard that acts as the "brain" of the computer. It performs all the calculations and data processing.</p>
+        <p><b>System Unit:</b><br>
+        The system unit is the entire metal or plastic case that houses the CPU along with other internal components like the motherboard and power supply.</p>
+    </div>
+
+    <div style="margin-top: 20px;">
+        <p><b>Q2. Define two main types of computer casings.</b></p>
+        <p>The two main types are:</p>
+        <p><b>1. Desktop Casing:</b><br>
+        This is an older type of casing that is designed to lie flat on a desk, and the monitor is usually placed on top of it.</p>
+        <p><b>2. Tower Casing:</b><br>
+        This is the most common modern casing that stands upright (vertical) next to the monitor.</p>
+    </div>
+
+    <div style="margin-top: 20px;">
+        <p><b>Q3. List different parts of a motherboard.</b></p>
+        <p>Main parts of a motherboard include:</p>
+        <p>
+        - CPU Socket<br>
+        - RAM Slots (Memory Slots)<br>
+        - Power Supply Connector<br>
+        - Expansion Slots (AGP, PCI)<br>
+        - BIOS Chip and CMOS Battery
+        </p>
+    </div>
+
+    <div style="margin-top: 20px;">
+        <p><b>Q4. What is the role of BIOS in computer system?</b></p>
+        <p><b>Role of BIOS:</b><br>
+        BIOS (Basic Input Output System) is responsible for starting the computer's hardware during the "booting" process. It also helps the Operating System communicate with hardware devices like keyboards and drives.</p>
+    </div>
+
+    <div style="margin-top: 20px;">
+        <p><b>Q5. Differentiate between a port and a slot.</b></p>
+        <p><b>Port:</b><br>
+        A port is a physical socket on the back or front of the system unit used to connect external devices like a mouse, keyboard, or printer.</p>
+        <p><b>Slot:</b><br>
+        A slot is an internal socket on the motherboard used to plug in circuit boards or expansion cards (like Video cards) to add new features.</p>
+    </div>
+
+    <div style="margin-top: 20px;">
+        <p><b>Q6. Name different types of data cables with their purpose of use.</b></p>
+        <p><b>1. IDE Cable:</b><br>
+        Used for connecting older hard drives and CD/DVD drives to the motherboard.</p>
+        <p><b>2. SATA Cable:</b><br>
+        A faster, modern cable used for connecting current hard drives (HDD) and SSDs.</p>
+    </div>
+
+    <div style="margin-top: 20px;">
+        <p><b>Q7. Why cooling system is important for a computer?</b></p>
+        <p><b>Importance:</b><br>
+        Computer components generate a lot of heat while working. A cooling system (fans and heat sinks) is essential to remove this heat so that components do not get damaged or cause the computer to crash.</p>
+    </div>
+
+    <div style="margin-top: 20px;">
+        <p><b>Q8. Differentiate between SIMM and DIMM.</b></p>
+        <p><b>SIMM (Single In-Line Memory Module):</b><br>
+        An older type of memory module where pins on both sides are connected to each other, providing a 32-bit data path.</p>
+        <p><b>DIMM (Dual In-Line Memory Module):</b><br>
+        A modern type where pins on both sides are independent, providing a much faster 64-bit data path for the CPU.</p>
+    </div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 4 - Long Question 1</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            line-height: 1.8;
+            background-color: #e9ecef;
+            margin: 0;
+            padding: 40px 20px;
+        }
+        .register-page {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 60px;
+            border-left: 40px solid #f8f9fa; /* Margin effect */
+            box-shadow: 0 0 20px rgba(0,0,0,0.2);
+            position: relative;
+        }
+        /* Blue lines effect like a register */
+        .register-page::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 40px;
+            width: 2px; height: 100%;
+            background: rgba(255, 0, 0, 0.3);
+        }
+        h1 {
+            color: #002366;
+            text-align: center;
+            text-decoration: underline;
+            text-transform: uppercase;
+            font-size: 28px;
+        }
+        .question-statement {
+            font-weight: bold;
+            font-size: 20px;
+            background: #fdfd96;
+            padding: 15px;
+            border: 1px solid #ccc;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #d32f2f;
+            border-bottom: 2px solid #002366;
+            display: inline-block;
+            margin-top: 40px;
+        }
+        h3 {
+            color: #002366;
+            text-decoration: underline;
+        }
+        p, li {
+            font-size: 18px;
+            text-align: justify;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #1a73e8;
+        }
+        .note-box {
+            border: 2px dashed #002366;
+            padding: 20px;
+            margin: 20px 0;
+            background: #f0f7ff;
+        }
+        .footer-nav {
+            margin-top: 60px;
+            text-align: center;
+        }
+        .back-btn {
+            background: #002366;
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-family: Arial, sans-serif;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="register-page">
+        <h1>Computer Science - Grade XI</h1>
+        
+        <div class="question-statement">
+            Q1. Discuss in detail the different types of expansion cards used in a modern computer system. Explain their functions and importance.
+        </div>
+
+        <h2>1. DEFINITION OF EXPANSION CARDS</h2>
+        <p>
+            An <span class="highlight">Expansion Card</span> is a removable circuit board that is plugged into an expansion slot on the motherboard of a computer. These cards are also known as add-on cards, adapter cards, or interface cards. 
+        </p>
+        <p>
+            The primary purpose of an expansion card is to provide a connection between the computer's internal system and external peripheral devices, effectively "expanding" the computer's original capabilities without requiring a total system replacement.
+        </p>
+
+        <h2>2. MAJOR TYPES OF EXPANSION CARDS</h2>
+
+        <h3>A. Video Card (Graphics Card)</h3>
+        <p>
+            The Video Card is the most critical expansion card for visual output. It processes data and sends it to the monitor in the form of images.
+        </p>
+        <ul>
+            <li><strong>GPU:</strong> Modern video cards contain a Graphics Processing Unit (GPU) that handles complex mathematical calculations for 3D rendering.</li>
+            <li><strong>VRAM:</strong> They have dedicated video memory to store graphical textures.</li>
+            <li><strong>Usage:</strong> Essential for high-end gaming, professional video editing, and Graphic Designing.</li>
+        </ul>
+
+        <h3>B. Sound Card (Audio Card)</h3>
+        <p>
+            A sound card facilitates the input and output of audio signals to and from a computer under the control of computer programs.
+        </p>
+        <ul>
+            <li><strong>Digital-to-Analog Conversion:</strong> It converts digital data into analog sound waves for speakers.</li>
+            <li><strong>Analog-to-Digital Conversion:</strong> It records sound from a microphone and converts it into digital format.</li>
+            <li><strong>Components:</strong> Usually features ports like Line-In, Line-Out, and Microphone jacks.</li>
+        </ul>
+
+        <h3>C. Network Interface Card (NIC)</h3>
+        <p>
+            The <span class="highlight">NIC</span> is the hardware component that allows a computer to communicate over a computer network.
+        </p>
+        <ul>
+            <li><strong>MAC Address:</strong> Every NIC has a unique physical address burned into its chip for identification on the network.</li>
+            <li><strong>Wired NIC:</strong> Uses an RJ-45 port for Ethernet cable connections.</li>
+            <li><strong>Wireless NIC:</strong> Uses antennas to communicate via Wi-Fi signals.</li>
+        </ul>
+
+        <h3>D. Modem Card</h3>
+        <p>
+            Short for <span class="highlight">Modulator-Demodulator</span>, this card allows a computer to transmit data over telephone or cable lines.
+        </p>
+        <ul>
+            <li><strong>Modulation:</strong> Converts digital computer signals into analog signals for transmission.</li>
+            <li><strong>Demodulation:</strong> Converts incoming analog signals back into digital data.</li>
+        </ul>
+
+        <h2>3. IMPORTANCE OF EXPANSION CARDS</h2>
+        <div class="note-box">
+            <p>Expansion cards are vital because they provide <strong>Customization</strong> and <strong>Scalability</strong>. Users do not need to buy a new motherboard to get better graphics; they can simply upgrade the Video Card.</p>
+        </div>
+
+        <h3>Conclusion</h3>
+        <p>
+            In conclusion, expansion cards like Sound cards, Video cards, and NICs are the backbone of a computer's versatility. They allow the "Inside System Unit" to adapt to specialized needs, whether for professional networking or high-definition multimedia entertainment.
+        </p>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 4 - Detailed Ports Analysis</title>
+  
+        <div class="question-header">
+            Q2. Define Computer Ports and provide an in-depth discussion of the various types of ports, including their pin configurations and technical specifications.
+        </div>
+
+        <h2>1. OVERVIEW OF COMPUTER PORTS</h2>
+        <p>
+            In computer hardware, a <span class="highlight">Port</span> is a physical interface or connection point located on the system unit that allows the attachment of external peripheral devices. These ports act as communication gateways, enabling the motherboard to send and receive data from devices like keyboards, printers, and monitors.
+        </p>
+
+        <h2>2. SERIAL PORT (COM PORT)</h2>
+        <p>A serial port is a type of interface that transmits data sequentially, one bit at a time, over a single communication line.</p>
+        <div class="pin-info">
+            <strong>Pin Configuration:</strong>
+            <ul>
+                <li>Historically, these ports came in <span class="highlight">9-pin (DB-9)</span> or <span class="highlight">25-pin</span> versions.</li>
+                <li>They are often referred to as COM1, COM2, etc.</li>
+            </ul>
+        </div>
+        <p><strong>Common Usage:</strong> Older models of mice, external modems, and networking equipment.</p>
+
+        <h2>3. PARALLEL PORT (LPT PORT)</h2>
+        <p>Parallel ports transmit multiple bits of data simultaneously over multiple wires, making them faster than serial ports for short distances.</p>
+        <div class="pin-info">
+            <strong>Pin Configuration:</strong>
+            <ul>
+                <li>Standard parallel ports utilize a <span class="highlight">25-pin</span> female connector.</li>
+                <li>They are commonly identified in software as LPT1 or LPT2.</li>
+            </ul>
+        </div>
+        <p><strong>Common Usage:</strong> Traditionally used for connecting printers and scanners.</p>
+
+        <h2>4. UNIVERSAL SERIAL BUS (USB) PORT</h2>
+        <p>The USB port is the modern standard for connecting almost all peripheral devices due to its "Plug-and-Play" capability.</p>
+                <div class="pin-info">
+            <strong>Technical Specifications:</strong>
+            <ul>
+                <li><span class="highlight">USB 1.0/2.0:</span> Standard 4-pin configuration (Power, Ground, Data+, Data-).</li>
+                <li><span class="highlight">USB 3.0:</span> Includes 5 additional pins for "SuperSpeed" data transfer, totaling 9 pins.</li>
+                <li><span class="highlight">USB Type-C:</span> A 24-pin reversible connector supporting high power and data speeds.</li>
+            </ul>
+        </div>
+        <p><strong>Speed:</strong> USB 3.0 supports speeds up to <span class="highlight">4.8 Gbps</span>, which is nearly 10 times faster than USB 2.0.</p>
+
+        <h2>5. VIDEO DISPLAY PORTS</h2>
+        
+        <h3>A. VGA (Video Graphics Array)</h3>
+        <ul>
+            <li>An analog port with a <span class="highlight">15-pin</span> (DB-15) configuration arranged in three rows.</li>
+            <li>Primarily used for older CRT and LCD monitors.</li>
+        </ul>
+
+        <h3>B. HDMI (High-Definition Multimedia Interface)</h3>
+        <ul>
+            <li>A <span class="highlight">19-pin</span> digital interface.</li>
+            <li>Transmits both uncompressed high-definition video and multi-channel audio through a single cable.</li>
+        </ul>
+
+        <h2>6. SPECIALIZED INTERFACES</h2>
+
+        <h3>A. PS/2 Port</h3>
+        <p>A <span class="highlight">6-pin</span> mini-DIN connector used for older keyboards (purple) and mice (green).</p>
+
+        <h3>B. Ethernet (RJ-45) Port</h3>
+        <p>An <span class="highlight">8-pin</span> port used for connecting the computer to a wired Local Area Network (LAN).</p>
+
+        <h3>C. Firewire Port (IEEE 1394)</h3>
+        <p>Available in <span class="highlight">4-pin or 6-pin</span> versions, used for high-speed communication with digital camcorders and external hard drives.</p>
+
+       <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 4 - Ribbon Cables Analysis</title>
+    <style>
+       
+    </style>
+</head>
+<body>
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 4 - Memory Chips</title>
+    <style>
+        /* No page boundaries or borders */
+        body {
+            background-color: #ffffff;
+            color: #000000;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            text-align: center;
+            text-decoration: underline;
+        }
+
+        /* Question with a simple line under it */
+        .q-text {
+            font-weight: bold;
+            font-size: 20px;
+            border-bottom: 2px solid black;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            text-decoration: underline;
+            margin-top: 30px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        .nav {
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        a {
+            color: black;
+            font-weight: bold;
+            text-decoration: none;
+            border: 1px solid black;
+            padding: 5px 10px;
+        }
+    </style>
+</head>
+<body>
+
+
+    <div class="q-text">
+        Q4. Discuss different types of memory chips (RAM and ROM) in detail.
+    </div>
+
+    <h2>1. Introduction</h2>
+    <p>Memory chips are integrated circuits (ICs) that store data and instructions for the CPU. These are installed on the motherboard in SIMM or DIMM slots.</p>
+
+    <h2>2. RAM (Random Access Memory)</h2>
+    <p>RAM is the volatile main memory. "Volatile" means it loses data when power is turned off.</p>
+    
+    
+    <ul>
+        <li><b>SRAM (Static RAM):</b> Faster, used for Cache.</li>
+        <li><b>DRAM (Dynamic RAM):</b> Standard main memory that needs constant refreshing.</li>
+        <li><b>SDRAM:</b> Synchronized with the CPU clock.</li>
+        <li><b>DDR SDRAM:</b> Double Data Rate, much faster than regular SDRAM.</li>
+    </ul>
+
+    <h2>3. ROM (Read Only Memory)</h2>
+    <p>ROM is non-volatile (permanent) memory. It contains startup instructions like BIOS.</p>
+    
+    
+    <ul>
+        <li><b>PROM:</b> Programmable once.</li>
+        <li><b>EPROM:</b> Erasable by UV light.</li>
+        <li><b>EEPROM:</b> Erasable electrically.</li>
+    </ul>
+
+    <h2>4. Summary Table</h2>
+    <table>
+        <tr>
+            <th>Feature</th>
+            <th>RAM</th>
+            <th>ROM</th>
+        </tr>
+        <tr>
+            <td>Type</td>
+            <td>Volatile</td>
+            <td>Non-Volatile</td>
+        </tr>
+        <tr>
+            <td>Content</td>
+            <td>Active programs</td>
+            <td>Startup (BIOS)</td>
+        </tr>
+    </table>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 4 - Q5 Computer Buses</title>
+    <style>
+        /* Clean screen style without page boundaries */
+        body {
+            background-color: #ffffff;
+            color: #000000;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 30px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            text-align: center;
+            text-decoration: underline;
+            font-size: 24px;
+        }
+
+        /* Question with a solid black line under it */
+        .q-text {
+            font-weight: bold;
+            font-size: 20px;
+            border-bottom: 2px solid black;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            margin-top: 20px;
+        }
+
+        h2 {
+            text-decoration: underline;
+            margin-top: 30px;
+            font-size: 22px;
+        }
+
+        h3 {
+            margin-top: 20px;
+            font-size: 19px;
+        }
+
+        p, li {
+            font-size: 17px;
+            text-align: justify;
+        }
+
+        .bus-definition {
+            border-left: 3px solid black;
+            padding-left: 15px;
+            font-style: italic;
+            margin: 20px 0;
+        }
+
+        .footer {
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        a {
+            color: black;
+            font-weight: bold;
+            text-decoration: none;
+            border: 1px solid black;
+            padding: 8px 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 4 - Q5 Computer Buses</title>
+    <style>
+        /* Clean screen style without page boundaries */
+        body {
+            background-color: #ffffff;
+            color: #000000;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 30px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            text-align: center;
+            text-decoration: underline;
+            font-size: 24px;
+        }
+
+        /* Question with a solid black line under it */
+        .q-text {
+            font-weight: bold;
+            font-size: 20px;
+            border-bottom: 2px solid black;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            margin-top: 20px;
+        }
+
+        h2 {
+            text-decoration: underline;
+            margin-top: 30px;
+            font-size: 22px;
+        }
+
+        h3 {
+            margin-top: 20px;
+            font-size: 19px;
+        }
+
+        p, li {
+            font-size: 17px;
+            text-align: justify;
+        }
+
+        .bus-definition {
+            border-left: 3px solid black;
+            padding-left: 15px;
+            font-style: italic;
+            margin: 20px 0;
+        }
+
+        .footer {
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        a {
+            color: black;
+            font-weight: bold;
+            text-decoration: none;
+            border: 1px solid black;
+            padding: 8px 15px;
+        }
+    </style>
+</head>
+<body>
+
+
+    <div class="q-text">
+        Q5. What is a Bus? Explain the different types of buses in a computer system in detail.
+    </div>
+
+    <h2>Definition of Bus</h2>
+    <div class="bus-definition">
+        A bus is a communication path or a set of parallel wires that connects different components of a computer system. It is used to transfer data, addresses, and control signals between the CPU, memory, and input/output devices.
+    </div>
+
+    
+
+    <h2>Types of System Buses</h2>
+    <p>There are three main types of system buses used to manage data movement within the computer:</p>
+
+    <h3>1. Data Bus</h3>
+    <p>
+        The Data Bus is used to carry actual data between the CPU, memory, and peripheral devices. 
+        <ul>
+            <li>It is a bidirectional bus, meaning data can flow in both directions.</li>
+            <li>The number of wires in the data bus determines the "Bus Width" (e.g., 32-bit or 64-bit).</li>
+            <li>A wider data bus can carry more data at once, increasing the computer's speed.</li>
+        </ul>
+    </p>
+
+    <h3>2. Address Bus</h3>
+    <p>
+        The Address Bus carries information about where the data needs to go or where it is being read from.
+        <ul>
+            <li>It is a unidirectional bus, meaning it only carries addresses from the CPU to memory or I/O devices.</li>
+            <li>It identifies the specific location (address) in the memory for a data transfer.</li>
+            <li>The number of lines in the address bus determines the maximum amount of memory the CPU can access.</li>
+        </ul>
+    </p>
+
+    <h3>3. Control Bus</h3>
+    <p>
+        The Control Bus carries control signals (commands) from the CPU to other components to manage and coordinate activities.
+        <ul>
+            <li>It transmits signals like "Read," "Write," "Interrupt," and "Acknowledge".</li>
+            <li>This bus ensures that data is transferred at the right time and to the right place.</li>
+            <li>It monitors the status of various computer components.</li>
+        </ul>
+    </p>
+
+    <h2>Detailed Explanation</h2>
+    <p>
+        In a modern computer, these buses work together as a "System Bus." When the CPU wants to read data from memory, it first puts the memory address on the <b>Address Bus</b>. Then, it sends a "Read" signal through the <b>Control Bus</b>. Finally, the memory hardware puts the requested data on the <b>Data Bus</b>, which the CPU then receives. This coordination is essential for the computer to function correctly and efficiently.
+    </p>
+
+    
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 4 - Q6 SDRAM and DDR SDRAM</title>
+    <style>
+        body {
+            background-color: #ffffff;
+            color: #000000;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 30px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            text-align: center;
+            text-decoration: underline;
+            font-size: 24px;
+        }
+
+        .q-text {
+            font-weight: bold;
+            font-size: 20px;
+            border-bottom: 2px solid black;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            margin-top: 20px;
+        }
+
+        h2 {
+            text-decoration: underline;
+            margin-top: 30px;
+            font-size: 22px;
+        }
+
+        p, li {
+            font-size: 17px;
+            text-align: justify;
+        }
+
+        .footer {
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        a {
+            color: black;
+            font-weight: bold;
+            text-decoration: none;
+            border: 1px solid black;
+            padding: 8px 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 4 - Q6 SDRAM and DDR SDRAM</title>
+    <style>
+        body {
+            background-color: #ffffff;
+            color: #000000;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 30px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            text-align: center;
+            text-decoration: underline;
+            font-size: 24px;
+        }
+
+        .q-text {
+            font-weight: bold;
+            font-size: 20px;
+            border-bottom: 2px solid black;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            margin-top: 20px;
+        }
+
+        h2 {
+            text-decoration: underline;
+            margin-top: 30px;
+            font-size: 22px;
+        }
+
+        p, li {
+            font-size: 17px;
+            text-align: justify;
+        }
+
+        .footer {
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        a {
+            color: black;
+            font-weight: bold;
+            text-decoration: none;
+            border: 1px solid black;
+            padding: 8px 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>UNIT 4: INSIDE SYSTEM UNIT</h1>
+
+    <div class="q-text">
+        Q6. Write a detailed note on SDRAM and DDR SDRAM.
+    </div>
+
+    <h2>1. SDRAM (Synchronous DRAM)</h2>
+    <p>
+        SDRAM stands for Synchronous Dynamic Random Access Memory. It is a type of RAM that is synchronized with the system clock.
+    </p>
+    <ul>
+        <li>It is designed to deliver data in a very high-speed burst.</li>
+        <li>Since it stays synchronized with the CPU's clock, the CPU does not have to wait for the data to be ready.</li>
+        <li>This synchronization increases the efficiency of the computer system significantly.</li>
+    </ul>
+
+    
+
+    <h2>2. DDR SDRAM (Double Data Rate SDRAM)</h2>
+    <p>
+        DDR SDRAM is an advanced and faster version of the standard SDRAM. It is the most common type of memory used in modern computers.
+    </p>
+    <ul>
+        <li>It can transfer data twice during a single clock cycle.</li>
+        <li>It uses both the "rising edge" and the "falling edge" of the clock signal to move data.</li>
+        <li>This doubling of data transfer makes it much faster than original SDRAM while consuming less power.</li>
+        <li>Common versions include DDR2, DDR3, and DDR4, each being faster than the previous one.</li>
+    </ul>
+
+
+    <h2>Main Differences</h2>
+    <p>
+        The primary difference is the speed of data transfer. Original SDRAM only transfers data once per clock cycle, whereas DDR SDRAM transfers data twice, effectively doubling the bandwidth. Modern systems exclusively use DDR technology because it meets the high-performance demands of current software.
+    </p>
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        color: black;
+    }
+    .question {
+        margin-bottom: 20px;
+    }
+    .options {
+        list-style-type: none;
+    }
+</style>
+</head>
+<body>
+
+    <div class="question">
+        <p>1. Which of the following device changes alternating current (AC) into low-voltage direct current (DC) to operate the processor and peripheral devices?</p>
+        <ul class="options">
+            <li>(a) UPS</li>
+            <li><strong>(b) Power Supply</strong></li>
+            <li>(c) Battery</li>
+            <li>(d) Generator</li>
+        </ul>
+    </div>
+
+    <div class="question">
+        <p>2. BIOS stands for:</p>
+        <ul class="options">
+            <li>(a) Basic Input Output System</li>
+            <li>(b) Binary Input Output System</li>
+            <li>(c) Basic Integrated Output System</li>
+            <li><strong>(d) Basic Input/Output System</strong></li>
+        </ul>
+    </div>
+
+    <div class="question">
+        <p>3. Openings or sockets in a computer motherboard where a circuit board or expansion card can be inserted to add new functionalities are called:</p>
+        <ul class="options">
+            <li>(a) Ports</li>
+            <li>(b) Buses</li>
+            <li>(c) Connectors</li>
+            <li><strong>(d) Expansion Slots</strong></li>
+        </ul>
+    </div>
+
+    <div class="question">
+        <p>4. Which port is a high-speed point-to-point channel primarily used for 3D computer graphics?</p>
+        <ul class="options">
+            <li><strong>(a) AGP</strong></li>
+            <li>(b) USB</li>
+            <li>(c) LPT</li>
+            <li>(d) PS/2</li>
+        </ul>
+    </div>
+
+    <div class="question">
+        <p>5. The new technology cable for connecting storage drives to a computer is:</p>
+        <ul class="options">
+            <li>(a) IDE</li>
+            <li>(b) PATA</li>
+            <li>(c) SCSI</li>
+            <li><strong>(d) SATA</strong></li>
+        </ul>
+    </div>
+
+    <div class="question">
+        <p>6. Which of the following is the fastest slot?</p>
+        <ul class="options">
+            <li>(a) ISA</li>
+            <li>(b) PCI</li>
+            <li><strong>(c) PCIe</strong></li>
+            <li>(d) AGP</li>
+        </ul>
+    </div>
+
+    <div class="question">
+        <p>7. __________ is the circuit which enables the CPU to communicate with disk drives.</p>
+        <ul class="options">
+            <li>(a) Memory</li>
+            <li><strong>(b) Disk controller</strong></li>
+            <li>(c) Bus</li>
+            <li>(d) Port</li>
+        </ul>
+    </div>
+
+    <div class="question">
+        <p>8. __________ is the most commonly used port in modern computers for connecting a large variety of devices to the computer.</p>
+        <ul class="options">
+            <li><strong>(a) USB</strong></li>
+            <li>(b) PS/2</li>
+            <li>(c) Firewire</li>
+            <li>(d) LPT1</li>
+        </ul>
+    </div>
+
+    <div class="question">
+        <p>9. Which of the following cards facilitates the input and output of audio signals to and from a computer?</p>
+        <ul class="options">
+            <li>(a) Video Card</li>
+            <li>(b) Modem Card</li>
+            <li><strong>(c) Sound card</strong></li>
+            <li>(d) Network Interface Card</li>
+        </ul>
+    </div>
+
+    <div class="question">
+        <p>10. What does SIMM stand for?</p>
+        <ul class="options">
+            <li>(a) System In-Line Memory Module</li>
+            <li>(b) Synchronous In-Line Memory Module</li>
+            <li><strong>(c) Single In-line Memory Module</strong></li>
+            <li>(d) Serial In-line Memory Module</li>
+        </ul>
+    </div>
+<style>
+    /* Buttons ka Table/Container Style */
+    .custom-nav-section {
+        margin-top: 60px;
+        padding: 30px 0;
+        border-top: 3px double #000;
+        text-align: center;
+        background-color: #f9f9f9; /* Halki si background depth ke liye */
+    }
+
+    .nav-flex {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    /* Common Button Base Style */
+    .btn-action {
+        text-decoration: none;
+        padding: 14px 30px;
+        font-weight: bold;
+        font-family: 'Arial', sans-serif;
+        font-size: 16px;
+        border-radius: 4px;
+        min-width: 160px;
+        display: inline-block;
+        transition: all 0.3s ease;
+        border: 1px solid #444;
+        box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    }
+
+    /* 1. Gray - Left (Previous Lesson) */
+    .btn-left {
+        background-color: #808080; 
+        color: #ffffff !important;
+    }
+
+    /* 2. Silver White - Middle (Home Page) */
+    .btn-mid {
+        background-color: #C0C0C0; 
+        color: #000000 !important;
+    }
+
+    /* 3. Navy Blue - Right (Next Lesson) */
+    .btn-right {
+        background-color: #000080; 
+        color: #ffffff !important;
+    }
+
+    /* Hover Effects */
+    .btn-action:hover {
+        transform: translateY(-3px);
+        box-shadow: 4px 4px 10px rgba(0,0,0,0.3);
+        opacity: 0.9;
+    }
+
+    /* Footer Text */
+    .site-footer-text {
+        margin-top: 20px;
+        font-size: 14px;
+        color: #666;
+        font-style: italic;
+    }
+</style>
+
+<div class="custom-nav-section">
+    <div class="nav-flex">
+        <a href="unit3.html" class="btn-action btn-left">← Previous Lesson</a>
+        
+        <a href="index.html" class="btn-action btn-mid">🏠 Home Page</a>
+        
+        <a href="unit5.html" class="btn-action btn-right">Next Lesson →</a>
+    </div>
+    <p class="site-footer-text">© 2026 Computer Science XI - All Rights Reserved</p>
+</div>
+</body>
+</html>

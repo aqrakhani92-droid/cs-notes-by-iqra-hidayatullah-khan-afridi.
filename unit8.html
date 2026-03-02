@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 8 - Database Development Exercise (Pg. 84)</title>
+    <style>
+        body 
+        {
+            background-color: #ffffff;
+            color: #000000;
+            font-family: "Times New Roman", Times, serif;
+            margin: 0;
+            padding: 60px;
+            line-height: 2.2; /* Double spacing for length */
+        }
+        h1 { text-align: center; text-decoration: underline; font-size: 28px; margin-bottom: 50px; font-weight: bold; }
+        h2 { border-bottom: 3px solid black; display: block; margin-top: 60px; text-transform: uppercase; font-size: 22px; padding-bottom: 5px; }
+        h3 { font-size: 20px; font-weight: bold; margin-top: 35px; text-decoration: underline; }
+        p, li { font-size: 19px; text-align: justify; margin-bottom: 25px; }
+        .exercise-block { border: 2px solid black; padding: 45px; margin-bottom: 90px; }
+        .correct-ans { background-color: #f2f2f2; font-weight: bold; padding: 2px 8px; border: 1px solid #000; text-decoration: underline; }
+        b { font-weight: bold; }
+    </style>
+</head>
+<body>
+<header style="background: #2c3e50; color: white; padding: 40px; text-align: center; font-family: sans-serif;">
+    <h1 style="margin: 0;">Unit 8: Database Development </h1>
+    <p style="font-size: 1.2rem;">Detailed Solution of All Exercise Questions</p>
+    <a href="index.html" style="color: #3498db; text-decoration: none; font-weight: bold;">← Back to Main Menu</a>
+</header>
+
+<main style="max-width: 1000px; margin: 30px auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 5px 25px rgba(0,0,0,0.1); font-family: 'Segoe UI', Tahoma, Geneva, sans-serif;">
+
+    <h2 style="color: #2c3e50; border-bottom: 4px solid #3498db; padding-bottom: 10px;">Part A: Short Answer Questions</h2>
+
+    <div style="margin-bottom: 30px;">
+
+    <h1>UNIT 8: DATABASE DEVELOPMENT - COMPLETE EXERCISE (PG. 84)</h1>
+
+    <div class="exercise-block">
+        <h2>Q1. Select the best choice for the following MCQs.</h2>
+        <ol>
+            <li>Which of the following is used to store data in a database?<br> 
+            <b>(a) <span class="correct-ans">Table</span></b> (b) Form (c) Query (d) Report</li>
+            
+            <li>__________ is a window that displays data for viewing, entering and editing information.<br> 
+            (a) Table <b>(b) <span class="correct-ans">Form</span></b> (c) Query (d) Report</li>
+            
+            <li>Which of the following is logical data type?<br> 
+            (a) Text (b) Hyperlink (c) Autonumber <b>(d) <span class="correct-ans">Yes/No</span></b></li>
+            
+            <li>__________ is an open source application program.<br> 
+            (a) MS Access <b>(b) <span class="correct-ans">OpenOffice Base</span></b> (c) SQL Server (d) MS Word</li>
+            
+            <li>What is the maximum size of short text field data type?<br> 
+            (a) 253 (b) 254 <b>(c) <span class="correct-ans">255</span></b> (d) 256</li>
+            
+            <li>__________ Key is a unique key field in a table.<br> 
+            (a) Secondary (b) Foreign (c) Composite <b>(d) <span class="correct-ans">Primary</span></b></li>
+            
+            <li>Which key is used to create One-to-Many relationship between tables?<br> 
+            (a) Secondary <b>(b) <span class="correct-ans">Foreign</span></b> (c) Composite (d) Primary</li>
+            
+            <li>__________ is used to display data in an organized manner, so that users can print it.<br> 
+            (a) Table (b) Form (c) Query <b>(d) <span class="correct-ans">Report</span></b></li>
+        </ol>
+    </div>
+
+    <div class="exercise-block">
+        <h2>Q2. Give short answers to the following questions.</h2>
+
+        <h3>i. Name different types of database management systems.</h3>
+        <p>Database Management Systems (DBMS) are categorized based on how they organize data. The common types include Relational DBMS (RDBMS) like MS Access and Oracle, Hierarchical DBMS, Network DBMS, and Object-Oriented DBMS. Modern systems mostly use the Relational type.</p>
+
+        <h3>ii. What is OpenOffice Base?</h3>
+        <p>OpenOffice Base is a fully featured desktop database management system designed to meet the needs of a broad array of users. It is an "Open Source" application, meaning it is free to use and modify. It allows users to create tables, queries, forms, and reports, similar to Microsoft Access.</p>
+
+        <h3>iii. How forms are useful in database?</h3>
+        <p>Forms provide a user-friendly interface for interacting with the database. They are useful because they allow non-technical users to enter, edit, and view records without having to interact directly with complex tables. Forms can also include data validation to prevent incorrect entries.</p>
+
+        <h3>iv. Name common Access database objects.</h3>
+        <p>Microsoft Access consists of four main objects used to manage information: <br>
+        1. <b>Tables</b> (to store data) <br>
+        2. <b>Forms</b> (for data entry) <br>
+        3. <b>Queries</b> (to search data) <br>
+        4. <b>Reports</b> (for printing and summarizing data).</p>
+
+        <h3>v. How primary key is assigned in a table?</h3>
+        <p>In MS Access, a primary key is assigned in "Design View." You select the desired field (like Student_ID) and click the "Primary Key" button on the Design tab. This places a small key icon next to the field name, indicating that the field must contain unique, non-null values.</p>
+
+        <h3>vi. What is a report?</h3>
+        <p>A report is an Access object designed for formatting, calculating, and printing summarized data. It takes information from tables or queries and presents it in a professional layout that is easy to read and distribute to stakeholders for decision-making purposes.</p>
+
+         <h3>vii. How relationship can be edited in Access?</h3>
+        <p>To edit a relationship, you must go to the <b>Database Tools</b> tab and click on the <b>Relationships</b> button. In the window that appears, right-click on the specific line connecting the two tables and select the <b>Edit Relationship</b> option. This opens a dialog box where you can change the join type, enforce referential integrity, or update the fields used for the link.</p>
+
+        <h3>viii. Name different navigation buttons in a form.</h3>
+        <p>Navigation buttons are used to move through records in a form. The common buttons are: <br>
+        1. <b>First Record</b> (moves to the start). <br>
+        2. <b>Previous Record</b> (moves one step back). <br>
+        3. <b>Next Record</b> (moves one step forward). <br>
+        4. <b>Last Record</b> (moves to the final entry). <br>
+        5. <b>New Blank Record</b> (used to enter a fresh entry).</p>
+    </div>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 8 - Detailed Long Answers (Q3)</title>
+    <style>
+        /* Simple Black Pen Style */
+        body {
+            background-color: #ffffff;
+            color: #000000;
+            font-family: "Times New Roman", Times, serif;
+            margin: 0;
+            padding: 50px;
+            line-height: 2.2; /* Extra spacing for register length */
+        }
+        h1 { text-align: center; text-decoration: underline; font-size: 28px; margin-bottom: 50px; font-weight: bold; }
+        h2 { border-bottom: 2px solid black; display: block; margin-top: 60px; text-transform: uppercase; font-size: 22px; padding-bottom: 5px; }
+        h3 { font-size: 20px; font-weight: bold; margin-top: 35px; text-decoration: underline; }
+        p { font-size: 19px; text-align: justify; margin-bottom: 25px; text-indent: 35px; }
+        li { font-size: 19px; margin-bottom: 15px; text-align: justify; }
+        .answer-block { border: 2px solid black; padding: 40px; margin-bottom: 80px; }
+        b { font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <h1>Q3. GIVE DETAILED ANSWERS TO THE FOLLOWING QUESTIONS</h1>
+
+    <div class="answer-block">
+        <h2>i. Explain the following database objects: (a) Tables (b) Forms (c) Queries (d) Reports.</h2>
+        
+        <h3>(a) Tables</h3>
+        <p>Tables are the most fundamental objects in any database system, as they are the primary containers where all raw data is physically stored. A table is organized into horizontal rows called <b>Records</b> and vertical columns called <b>Fields</b>. Each table typically represents a specific entity, such as Students, Employees, or Products. Without tables, no other database object can function, as there would be no data to display, search, or print. Proper table design involves selecting unique primary keys and correct data types to prevent data redundancy and ensure the accuracy of information over time.</p>
+        
+
+        <h3>(b) Forms</h3>
+        <p>Forms are graphical user interfaces (GUI) designed to make the process of data entry, editing, and viewing much more intuitive and user-friendly. Instead of forcing a user to interact directly with a complex and intimidating spreadsheet-like table, a form displays one record at a time in an organized layout. Forms can be customized with various controls like text boxes, drop-down menus, radio buttons, and command buttons. These tools help guide the user through the data entry process, ensuring that the information is entered correctly and reducing the risk of accidental errors or data corruption.</p>
+
+        <h3>(c) Queries</h3>
+        <p>A Query is a powerful database tool used to ask specific questions about the data and retrieve results that meet certain conditions. For example, a query can find all customers who have outstanding balances or list students who scored above 90% in their exams. Queries are dynamic; they do not store data themselves but pull the most up-to-date information from one or more tables whenever they are executed. They are essential for filtering through thousands of records to find exactly what is needed for analysis or for use in reports and forms.</p>
+
+        <h3>(d) Reports</h3>
+        <p>Reports are the professional output objects of a database, specifically designed for formatting, summarizing, and printing data. While forms are optimized for input, reports are optimized for viewing and sharing high-quality information. A report allows you to group data meaningfully—such as grouping sales by region—and perform calculations like grand totals, averages, or counts. Reports transform raw table data into a polished document that includes headers, footers, page numbers, and even charts, making them ideal for distribution during business meetings or for official documentation.</p>
+        
+    </div>
+
+    <div class="answer-block">
+        <h2>ii. Explain different data types used in Access.</h2>
+        <p>Data types are instructions that tell MS Access how to store and interpret the data entered into a field. The <b>Short Text</b> data type is the most versatile and common, used for storing alphanumeric characters like names, phone numbers, or addresses, with a maximum limit of 255 characters. For long descriptive narratives or notes that exceed this limit, the <b>Long Text</b> (formerly known as Memo) data type is used, which can store over 65,000 characters of detailed information.</p>
+        <p>For quantitative and financial information, Access provides the <b>Number</b> and <b>Currency</b> data types. The Number type is used for values that will be used in mathematical calculations, while the Currency type is specifically designed for monetary values to prevent rounding errors and automatically apply currency symbols. Other specialized types include <b>Date/Time</b> for tracking calendar dates, <b>Yes/No</b> for logical boolean values, and <b>AutoNumber</b>, which is vital for primary keys as it automatically assigns a unique, non-repeating integer to every new record added to the table.</p>
+        
+    </div>
+
+    <div class="answer-block">
+        <h2>iii. Describe two methods of creating a table in Access.</h2>
+        <p>The first method is <b>Design View</b>, which is the preferred choice for database professionals because it offers complete control over the table's architecture. In this view, the user manually enters each field name and selects the most appropriate data type for it. It also allows for the configuration of detailed "Field Properties," such as setting a primary key, defining field sizes, and creating validation rules to ensure data quality. This method ensures that the database is built on a solid, logical foundation that is easy to manage as the system grows.</p>
+        <p>The second method is <b>Datasheet View</b>, which is highly intuitive and looks very similar to an Excel spreadsheet. In this method, the user can start typing data immediately into a grid, and Access automatically assigns generic field names and attempts to determine the data type based on the input. While this method is much faster for simple projects or quick data entry, it lacks the technical precision of Design View. Users often find themselves switching back to Design View later to fix field names and ensure that the primary keys and relationships are correctly established for a professional system.</p>
+        
+    </div>
+
+    <div class="answer-block">
+        <h2>iv. Explain the process of creating forms in Access.</h2>
+        <p>The most efficient way to create a form in Microsoft Access is by using the <b>Form Wizard</b>, which guides the user through a step-by-step process. First, the user must navigate to the "Create" tab and click the "Form Wizard" button. The wizard then asks you to select the table or query that will act as the data source. You then move the specific fields you want to include from the "Available Fields" list to the "Selected Fields" list. This allows you to hide sensitive information, like passwords or salary details, from the final user interface.</p>
+        <p>After selecting the fields, the wizard prompts you to choose a layout for your form, such as <b>Columnar</b>, <b>Tabular</b>, or <b>Datasheet</b>. The Columnar layout is the most popular because it presents one record per screen, which is ideal for manual data entry. Finally, you provide a title for the form and click "Finish." The generated form can then be opened in <b>Design View</b> for further refinement, where you can add company logos, change font styles, and insert command buttons for actions like "Save," "Print," or "Close," making the form fully interactive for the end-user.</p>
+        
+    </div>
+
+    <div class="answer-block">
+        <h2>v. Write the steps for creating relationships between tables.</h2>
+        <p>Creating relationships is a critical step in database development that links data from different tables based on common fields. To begin, you must first close all open tables and navigate to the <b>Database Tools</b> tab, where you click the <b>Relationships</b> icon. A "Show Table" dialog box will appear, allowing you to select the tables you want to connect. Once the table boxes are visible in the relationship window, you identify the primary key in the "parent" table and the corresponding foreign key in the "child" table.</p>
+        <p>To establish the link, you click on the <b>Primary Key</b> and drag it directly onto the <b>Foreign Key</b> in the other table. This action opens the "Edit Relationships" dialog box. It is highly recommended to check the <b>Enforce Referential Integrity</b> box, which ensures that no record can be added to the child table unless a matching record exists in the parent table. After confirming that the relationship type is correct (usually One-to-Many), click "Create." A line will appear connecting the two tables, symbolizing the logical bond that maintains data consistency across the entire database.</p>
+        
+    </div>
+
+    <div class="answer-block">
+        <h2>vi. Explain different types of queries used in Access.</h2>
+        <p>Queries in MS Access are categorized based on their function and the impact they have on the data. The <b>Select Query</b> is the most common type; its primary job is to retrieve data from one or more tables and display it for the user to view. It does not modify the data in any way; it simply filters it based on specific criteria. For example, a Select Query can be used to generate a list of all products that are currently out of stock. This type of query is the starting point for most data retrieval and reporting tasks.</p>
+        <p>The second major category is <b>Action Queries</b>, which are used to perform mass changes to the data within the tables. These include <b>Update Queries</b> (to change existing values), <b>Delete Queries</b> (to remove specific records), <b>Append Queries</b> (to add data to another table), and <b>Make-Table Queries</b> (to create a brand new table from specific data). Because Action Queries actually change the content of the database, they are very powerful and should be used with caution. Additionally, <b>Parameter Queries</b> can be created to ask the user for specific input—like a date range—every time the query is run, making it a flexible tool for various business needs.</p>
+    </div>
+
+    <div class="answer-block">
+        <h2>vii. How can One-to-Many relationship be created between two tables? Give example.</h2>
+        <p>A <b>One-to-Many</b> relationship is the most frequent relationship type in a database. It occurs when a single record in the "One" side (parent table) can be related to many records in the "Many" side (child table), but each record in the child table belongs to only one record in the parent table. To create this relationship, you must take the <b>Primary Key</b> of the table on the "One" side and add it as a <b>Foreign Key</b> in the table on the "Many" side. This foreign key acts as the link that allows the database to keep track of which records belong together.</p>
+        <p><b>Example:</b> Consider a relationship between a <b>Customer</b> table and an <b>Orders</b> table. One single customer can place many different orders over time, but each specific order belongs to only that one customer. In this scenario, the <i>Customer_ID</i> is the primary key in the Customer table. By placing that <i>Customer_ID</i> as a foreign key in the Orders table, a One-to-Many relationship is established. When you link these fields in the Relationships window and enforce referential integrity, Access ensures that you cannot assign an order to a Customer_ID that does not actually exist in the parent table.</p>
+    </div>
+
+    <div class="answer-block">
+        <h2>viii. What is a Report? How report is created using wizard option in Access 2016?</h2>
+        <p>A <b>Report</b> is a specialized database object used for organizing, summarizing, and presenting information in a formal, printable format. Unlike forms, which are designed for data entry, reports are "read-only" and are intended for output and analysis. They are the primary way to share database results with others, allowing for the grouping of data, the addition of page headers and footers, and the calculation of totals or averages at the end of each section. Reports are essential for turning raw, disorganized data into meaningful business intelligence.</p>
+        <p>To create a report using the <b>Report Wizard</b> in Access 2016, go to the "Create" tab and click the "Report Wizard" button. First, you select the tables or queries that contain the data you want to display. Next, you choose which specific fields to include in the report. The wizard then allows you to add <b>Grouping Levels</b>, such as grouping students by their class or grade. You can also specify a <b>Sorting Order</b> for the records. Finally, the wizard asks you to choose a layout and a style before you provide a name for the report and click "Finish." The resulting report is then displayed in Print Preview, ready for professional use.</p>
+        
+    </div>
+<style>
+    /* Buttons ka Table/Container Style */
+    .custom-nav-section {
+        margin-top: 60px;
+        padding: 30px 0;
+        border-top: 3px double #000;
+        text-align: center;
+        background-color: #f9f9f9; /* Halki si background depth ke liye */
+    }
+
+    .nav-flex {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    /* Common Button Base Style */
+    .btn-action {
+        text-decoration: none;
+        padding: 14px 30px;
+        font-weight: bold;
+        font-family: 'Arial', sans-serif;
+        font-size: 16px;
+        border-radius: 4px;
+        min-width: 160px;
+        display: inline-block;
+        transition: all 0.3s ease;
+        border: 1px solid #444;
+        box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    }
+
+    /* 1. Gray - Left (Previous Lesson) */
+    .btn-left {
+        background-color: #808080; 
+        color: #ffffff !important;
+    }
+
+    /* 2. Silver White - Middle (Home Page) */
+    .btn-mid {
+        background-color: #C0C0C0; 
+        color: #000000 !important;
+    }
+
+    /* 3. Navy Blue - Right (Next Lesson) */
+    .btn-right {
+        background-color: #000080; 
+        color: #ffffff !important;
+    }
+
+    /* Hover Effects */
+    .btn-action:hover {
+        transform: translateY(-3px);
+        box-shadow: 4px 4px 10px rgba(0,0,0,0.3);
+        opacity: 0.9;
+    }
+
+    /* Footer Text */
+    .site-footer-text {
+        margin-top: 20px;
+        font-size: 14px;
+        color: #666;
+        font-style: italic;
+    }
+</style>
+
+<div class="custom-nav-section">
+    <div class="nav-flex">
+        <a href="unit7.html" class="btn-action btn-left">← Previous Lesson</a>
+        
+        <a href="index.html" class="btn-action btn-mid">🏠 Home Page</a>
+        
+    </div>
+    <p class="site-footer-text">© 2026 Computer Science XI - All Rights Reserved</p>
+</div>
+<footer style="text-align: center; padding: 30px; background: #2c3e50; color: white;">
+    <p>© 2026 Educational Resource | Authored by Iqra hidayatullah khan afridi <br> student (frontier collage peshawar)</p>
+</footer> 
+</body>
+</html>
